@@ -510,7 +510,7 @@ $('#ord').addEventListener('click',e=>{
   recap();
   track();
   if(ord.fromCart){cart=[];save();count()}
-  setTimeout(()=>{$('#ord').innerHTML=`<div class="done"><b>${I.chk}</b><h2>Dernière étape</h2><p style="color:var(--mut)">Ton message est prêt dans WhatsApp. Appuie sur la <b style="display:inline;width:auto;height:auto;background:none;color:var(--wa);animation:none">flèche verte ➤</b> pour l'envoyer. Si WhatsApp ne s'est pas ouvert, appuie ici :</p><a class="btn bw send" href="${esc(t.href)}" target="_blank" rel="noopener noreferrer">${I.wa}Ouvrir WhatsApp</a><button class="btn bl send" data-x>Continuer mes achats</button></div>`},400);
+  setTimeout(()=>{$('#ord').innerHTML=`<div class="done"><b>${I.chk}</b><h2>Bravo, commande prête ! 🎉</h2><p style="color:var(--mut)">Ton message est prêt dans WhatsApp. Appuie sur la <b style="display:inline;width:auto;height:auto;background:none;color:var(--wa);animation:none">flèche verte ➤</b> pour l'envoyer. Si WhatsApp ne s'est pas ouvert, appuie ici :</p><a class="btn bw send" href="${esc(t.href)}" target="_blank" rel="noopener noreferrer">${I.wa}Ouvrir WhatsApp</a><button class="btn bl send" data-x>Continuer mes achats</button></div>`},400);
  }
 });
 $('#ov').onclick=()=>closeSh();
@@ -560,8 +560,19 @@ const SND={tap:()=>tone(620,.07,'sine',.09,880),pick:()=>{tone(523,.09,'triangle
 const play=k=>{if(muted)return;SND[k]();try{navigator.vibrate&&navigator.vibrate(k==='ok'?[20,40,30]:12)}catch(e){}};
 const sndUI=()=>{$('#sndW').style.display=muted?'none':'';$('#sndX').style.display=muted?'':'none';$('#sndBtn').setAttribute('aria-label',muted?'Activer le son':'Couper le son')};
 $('#sndBtn').addEventListener('click',e=>{e.stopPropagation();muted=!muted;try{localStorage.setItem('bz-son',muted?'0':'1')}catch(e){}sndUI();if(!muted)play('tap')});
-document.addEventListener('pointerdown',e=>{const t=e.target.closest('a,button');if(!t||t.id==='sndBtn')return;
- const k=t.id==='osend'?'ok':t.id==='add'?'add':(t.dataset.z!=null||t.closest('#ofs,#opts'))?'pick':'tap';play(k)},{passive:true});
+document.addEventListener('click',e=>{const t=e.target.closest('a,button');if(!t||t.id==='sndBtn')return;
+ if(t.id==='osend'){if(zone>-1){win();confetti()}return}
+ if(t.matches('a.pc,a.sl,a.back,#buy,#sbb,#add,#cartBtn,#cgo,#hwa,[data-z],[data-n]'))play(t.id==='add'?'add':'tap')});
+const win=()=>{if(muted)return;[[523,0],[659,110],[784,220],[1047,330]].forEach(([f,d])=>setTimeout(()=>tone(f,.18,'triangle',.13),d));setTimeout(()=>{tone(1047,.6,'triangle',.12);tone(1319,.6,'sine',.07);tone(1568,.6,'sine',.05)},470);try{navigator.vibrate&&navigator.vibrate([30,50,30,50,80])}catch(e){}};
+function confetti(){
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-events:none';document.body.appendChild(c);
+ const x=c.getContext('2d'),W=c.width=innerWidth*devicePixelRatio,H=c.height=innerHeight*devicePixelRatio,r=devicePixelRatio;
+ const col=['#ff6a00','#16a34a','#facc15','#3b82f6','#ec4899','#a855f7'];
+ const P=[];for(let i=0;i<160;i++){const L=i%2,a=(L?-1:1)*(Math.PI/2.6+Math.random()*.6);P.push({x:L?W:0,y:H*.75,vx:Math.sin(a)*(8+Math.random()*10)*r*-1*(L?-1:1)*(L?1:-1),vy:-(14+Math.random()*12)*r,s:(5+Math.random()*6)*r,c:col[i%6],a:Math.random()*6,va:(Math.random()-.5)*.3})}
+ P.forEach((p,i)=>{p.vx=(i%2?-1:1)*(4+Math.random()*9)*r});
+ let t=0;(function f(){t++;x.clearRect(0,0,W,H);P.forEach(p=>{p.vy+=.45*r;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.globalAlpha=Math.max(0,1-t/170);x.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);x.restore()});if(t<170)requestAnimationFrame(f);else c.remove()})();
+}
 sndUI();
 addEventListener('hashchange',route);
 fetch('data/boutique.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(init).catch(()=>{$('#grid').innerHTML='<p class="empty">Les articles n\'ont pas pu se charger. Actualise la page.</p>'});
