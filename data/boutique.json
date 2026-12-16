@@ -1,10 +1,7 @@
 {
   "whatsapp": "2250152604537",
   "numero_affiche": "01 52 60 45 37",
-  "facebook": "",
-  "tiktok": "",
-  "pixel_facebook": "",
-  "suivi_url": "",
+  "facebook": "https://www.facebook.com/share/1A74uHi2vA/",
   "annonce": "Paiement à la livraison · Livraison Abidjan 1 000 F · Hors Abidjan 1 500 F · Commande en 1 minute",
   "livraison": [
     {
@@ -15,7 +12,7 @@
     },
     {
       "zone": "Hors d'Abidjan",
-      "detail": "Bassam et intérieur du pays",
+      "detail": "Bassam- bingerville et intérieur du pays",
       "prix": 1500,
       "aide": "Ex : Bouaké, quartier Air France"
     }
@@ -26,8 +23,6 @@
       "nom": "Moto tournante transformable",
       "categorie": "Enfants",
       "prix": 7500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Coup de cœur",
       "visible": true,
       "accroche": "Elle roule, tourne sur elle-même, s'ouvre en engin du futur et s'illumine de partout.",
@@ -53,7 +48,6 @@
           "valeur": "Blanc et orange"
         }
       ],
-      "options": [],
       "contenu": "1 moto avec son pilote",
       "medias": [
         "images/moto-transformable.webp",
@@ -62,16 +56,13 @@
         "images/moto-deux-modes.webp",
         "images/moto-cascade.webp",
         "images/moto-lumieres-son.webp"
-      ],
-      "offres": []
+      ]
     },
     {
       "id": "sport-tel",
       "nom": "Élastique de sport avec support téléphone",
       "categorie": "Sport",
       "prix": 7900,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Nouveau",
       "visible": true,
       "accroche": "Fais tes abdos à la maison et suis ta vidéo d'entraînement sur le support téléphone.",
@@ -109,17 +100,13 @@
         "images/elastique-support-gris.webp",
         "images/elastique-exercices.webp",
         "images/elastique-support-rose.webp"
-      ],
-      "offres": []
+      ]
     },
     {
       "id": "sport",
       "nom": "Élastique de sport classique",
       "categorie": "Sport",
       "prix": 7900,
-      "ancien_prix": null,
-      "lot": "",
-      "badge": "",
       "visible": true,
       "accroche": "La barre d'abdos à ventouses qui remplace la salle de sport, chez toi.",
       "description": "Une barre d'abdos qui se fixe au sol par deux ventouses, avec des rouleaux en mousse pour bloquer les pieds pendant les relevés de buste et un élastique de traction avec poignée pour travailler les bras et le dos. Elle se pose sur un carrelage ou un sol lisse, sans perceuse ni vis.",
@@ -155,15 +142,13 @@
         "images/elastique-gris.webp",
         "images/elastique-noir-3.webp",
         "images/elastique-rose.webp"
-      ],
-      "offres": []
+      ]
     },
     {
       "id": "sacs",
       "nom": "Sacs de rangement blanc et noir",
       "categorie": "Maison",
       "prix": 9900,
-      "ancien_prix": null,
       "lot": "Lot de 4 sacs",
       "badge": "Lot de 4",
       "visible": true,
@@ -200,7 +185,6 @@
           "valeur": "4 sacs"
         }
       ],
-      "options": [],
       "contenu": "4 sacs de rangement",
       "medias": [
         "images/sac-blanc-noir.webp",
@@ -209,15 +193,13 @@
         "images/sac-blanc-noir-dimensions.webp",
         "images/sac-blanc-noir-atouts.webp",
         "images/sac-blanc-noir-usages.webp"
-      ],
-      "offres": []
+      ]
     },
     {
       "id": "sacs-gris",
       "nom": "Sacs de rangement noir et gris",
       "categorie": "Maison",
       "prix": 9900,
-      "ancien_prix": null,
       "lot": "Lot de 4 sacs",
       "badge": "Lot de 4",
       "visible": true,
@@ -250,23 +232,19 @@
           "valeur": "4 sacs"
         }
       ],
-      "options": [],
       "contenu": "4 sacs de rangement",
       "medias": [
         "images/sac-gris-armoire.webp",
         "images/sac-gris.webp",
         "images/sac-gris-atouts.webp",
         "images/sac-gris-details.webp"
-      ],
-      "offres": []
+      ]
     },
     {
       "id": "poubelle",
       "nom": "Mini poubelle de voiture",
       "categorie": "Auto",
       "prix": 5500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "2 pour 9 000 F",
       "visible": true,
       "accroche": "Fini les papiers et bouteilles qui traînent dans la voiture.",
@@ -290,15 +268,7 @@
           "valeur": "Pression + clapet"
         }
       ],
-      "options": [],
       "contenu": "1 poubelle de voiture",
-      "medias": [
-        "images/poubelle-auto-portiere.webp",
-        "images/poubelle-auto.webp",
-        "images/poubelle-auto-ouverte.webp",
-        "images/poubelle-auto-emplacements.webp",
-        "images/poubelle-auto-boisson.webp"
-      ],
       "offres": [
         {
           "label": "1 poubelle",
@@ -310,6 +280,13 @@
           "qte": 2,
           "prix": 9000
         }
+      ],
+      "medias": [
+        "images/poubelle-auto-portiere.webp",
+        "images/poubelle-auto.webp",
+        "images/poubelle-auto-ouverte.webp",
+        "images/poubelle-auto-emplacements.webp",
+        "images/poubelle-auto-boisson.webp"
       ]
     },
     {
@@ -317,8 +294,6 @@
       "nom": "Pistolet à bulles Rocket",
       "categorie": "Enfants",
       "prix": 5500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "2 pour 7 900 F",
       "visible": true,
       "accroche": "Un appui sur la gâchette et des centaines de bulles s'envolent, avec des lumières.",
@@ -354,6 +329,7 @@
         "Bleu",
         "Rose"
       ],
+      "contenu": "1 pistolet à bulles, 1 plateau, 1 bouteille de liquide à bulles 50 ml, dans sa boîte",
       "offres": [
         {
           "label": "1 pistolet",
@@ -366,7 +342,6 @@
           "prix": 7900
         }
       ],
-      "contenu": "1 pistolet à bulles, 1 plateau, 1 bouteille de liquide à bulles 50 ml, dans sa boîte",
       "medias": [
         "images/bulles-duo.webp",
         "images/bulles-main.webp",
@@ -382,8 +357,6 @@
       "nom": "Serpillière magique à torsion",
       "categorie": "Maison",
       "prix": 3500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "3 pour 9 500 F",
       "visible": true,
       "accroche": "Tu l'essores en tournant le manche : tes mains ne touchent jamais l'eau sale.",
@@ -408,18 +381,7 @@
           "valeur": "Fils torsadés"
         }
       ],
-      "options": [],
       "contenu": "1 tête de serpillière et 1 manche",
-      "medias": [
-        "images/serpilliere.webp",
-        "images/serpilliere-sans-mains.webp",
-        "images/serpilliere-essorage.webp",
-        "images/serpilliere-absorbante.webp",
-        "images/serpilliere-coins.webp",
-        "images/serpilliere-debout.webp",
-        "images/serpilliere-tete.webp",
-        "images/serpilliere-pieces.webp"
-      ],
       "offres": [
         {
           "label": "1 serpillière",
@@ -431,15 +393,22 @@
           "qte": 3,
           "prix": 9500
         }
+      ],
+      "medias": [
+        "images/serpilliere.webp",
+        "images/serpilliere-sans-mains.webp",
+        "images/serpilliere-essorage.webp",
+        "images/serpilliere-absorbante.webp",
+        "images/serpilliere-coins.webp",
+        "images/serpilliere-debout.webp",
+        "images/serpilliere-tete.webp",
+        "images/serpilliere-pieces.webp"
       ]
     },
     {
       "id": "cosmo",
       "nom": "Pistolet à bulles Cosmo",
       "categorie": "Enfants",
-      "prix": null,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Anti-fuite",
       "visible": true,
       "accroche": "10 sorties de bulles, des lumières, et un réservoir qui ne coule pas même la tête en bas.",
@@ -474,7 +443,6 @@
         "Violet",
         "Jaune"
       ],
-      "offres": [],
       "contenu": "1 pistolet à bulles avec son réservoir de liquide, dans sa boîte",
       "medias": [
         "images/cosmo-jaune.webp",
@@ -491,8 +459,6 @@
       "nom": "Ardoise magique LCD",
       "categorie": "Enfants",
       "prix": 3500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "2 pour 4 900 F",
       "visible": true,
       "accroche": "L'enfant dessine et écrit autant qu'il veut, sans papier, sans craie, sans encre. Un bouton et tout s'efface.",
@@ -524,7 +490,7 @@
           "valeur": "Selon le stock disponible"
         }
       ],
-      "options": [],
+      "contenu": "1 ardoise LCD 8,5 pouces avec son stylet",
       "offres": [
         {
           "label": "1 ardoise",
@@ -537,7 +503,6 @@
           "prix": 4900
         }
       ],
-      "contenu": "1 ardoise LCD 8,5 pouces avec son stylet",
       "medias": [
         "images/ardoise-couleurs.webp",
         "images/ardoise-dimensions.webp",
@@ -550,9 +515,6 @@
       "nom": "Corde à sauter",
       "categorie": "Sport",
       "prix": 2500,
-      "ancien_prix": null,
-      "lot": "",
-      "badge": "",
       "visible": true,
       "accroche": "Le cardio le plus simple et le moins cher : 10 minutes par jour, à la maison ou dans la cour.",
       "description": "Une corde à sauter légère avec des poignées en plastique faciles à tenir. Elle tourne vite et sans à-coups : idéale pour brûler des calories, travailler le souffle et l'endurance, ou s'échauffer avant le sport. Elle se range en boule dans un sac et s'emporte partout.",
@@ -577,8 +539,6 @@
           "valeur": "Selon le stock disponible"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 corde à sauter",
       "medias": [
         "images/corde-couleurs.webp",
@@ -592,8 +552,6 @@
       "nom": "Gourde pliable",
       "categorie": "Sport",
       "prix": 3900,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Pliable",
       "visible": true,
       "accroche": "Elle se plie comme un accordéon et tient dans la poche quand elle est vide.",
@@ -624,8 +582,6 @@
           "valeur": "Selon le stock disponible"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 gourde pliable avec son bouchon et son mousqueton",
       "medias": [
         "images/gourde-terrain.webp",
@@ -645,8 +601,6 @@
       "nom": "Sac à dos enfant coque rigide",
       "categorie": "Enfants",
       "prix": 6500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "4 modèles",
       "visible": true,
       "accroche": "Le petit sac à dos qui donne envie d'aller à l'école : coque solide, dessins rigolos, léger sur le dos.",
@@ -679,7 +633,6 @@
         "Escargot",
         "Océan"
       ],
-      "offres": [],
       "contenu": "1 sac à dos enfant",
       "medias": [
         "images/cartable-chat.webp",
@@ -693,9 +646,6 @@
       "nom": "Gourde enfant Petit Renne",
       "categorie": "Enfants",
       "prix": 2900,
-      "ancien_prix": null,
-      "lot": "",
-      "badge": "",
       "visible": true,
       "accroche": "La gourde à cornes de renne que les enfants adorent porter à l'école.",
       "description": "Une gourde transparente pour enfant avec un bouchon en forme de tête de renne et une étoile. Un appui sur l'étoile et le bouchon s'ouvre, la paille sort. Elle a une bandoulière colorée pour la porter en travers, à l'école ou en promenade. Le corps transparent montre ce qu'il reste à boire, et chaque gourde a son petit dessin : lapin, ourson, dino, astronaute… Plusieurs couleurs disponibles.",
@@ -721,8 +671,6 @@
           "valeur": "Selon le stock disponible"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 gourde avec paille et bandoulière",
       "medias": [
         "images/renne-couleurs.webp",
@@ -740,8 +688,6 @@
       "nom": "Écrin Cœur Surprise + bague offerte",
       "categorie": "Cadeaux",
       "prix": 9000,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Bague offerte",
       "visible": true,
       "accroche": "Un cœur fermé. Un appui sur le bouton doré, et la bague sort toute seule. Le moment qu'elle n'oubliera jamais.",
@@ -778,6 +724,7 @@
         "Noir",
         "Blanc"
       ],
+      "contenu": "1 écrin cœur, 1 bague offerte, 1 boîte cadeau",
       "offres": [
         {
           "label": "1 écrin + 1 bague (fiançailles)",
@@ -790,7 +737,6 @@
           "prix": 15000
         }
       ],
-      "contenu": "1 écrin cœur, 1 bague offerte, 1 boîte cadeau",
       "medias": [
         "images/ecrin-bague.webp",
         "images/ecrin-noir-rouge.webp",
@@ -810,8 +756,6 @@
       "nom": "Tableau magique lumineux 3D",
       "categorie": "Enfants",
       "prix": 5500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Lumineux",
       "visible": true,
       "accroche": "L'enfant dessine sur un tableau transparent qui s'allume, et ses dessins brillent en 3D avec les lunettes.",
@@ -842,8 +786,6 @@
           "valeur": "2 piles (non incluses)"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 tableau transparent, 1 socle lumineux, 4 feutres fluo effaçables, 3 modèles à dessiner, 1 paire de lunettes 3D, 1 chiffon",
       "medias": [
         "images/tableau3d-kit.webp",
@@ -859,8 +801,6 @@
       "nom": "Support téléphone magnétique 3 en 1",
       "categorie": "Maison",
       "prix": 4900,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "2 pour 7 500 F",
       "visible": true,
       "accroche": "Anneau pour tenir ton téléphone, pied pour le poser, aimant pour le coller au frigo. Tout en un.",
@@ -895,6 +835,7 @@
         "Noir graphite",
         "Blanc nacré"
       ],
+      "contenu": "1 support téléphone magnétique",
       "offres": [
         {
           "label": "1 support",
@@ -907,7 +848,6 @@
           "prix": 7500
         }
       ],
-      "contenu": "1 support téléphone magnétique",
       "medias": [
         "images/support-aimant.webp",
         "images/support-noir.webp",
@@ -921,8 +861,6 @@
       "nom": "Tapis antidérapant tableau de bord",
       "categorie": "Auto",
       "prix": 4900,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "4 en 1",
       "visible": true,
       "accroche": "Ton téléphone, tes clés, ta monnaie : tout reste en place sur le tableau de bord, même dans les virages.",
@@ -949,8 +887,6 @@
           "valeur": "Noir et rouge"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 tapis antidérapant avec support téléphone",
       "medias": [
         "images/tapis-usage.webp",
@@ -965,8 +901,6 @@
       "nom": "Peson électronique bagages 50 kg",
       "categorie": "Maison",
       "prix": 4900,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Jusqu'à 50 kg",
       "visible": true,
       "accroche": "Pèse ta valise avant l'aéroport et ne paie plus jamais d'excédent de bagages.",
@@ -997,8 +931,6 @@
           "valeur": "Tare, verrouillage du poids, arrêt automatique"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 peson électronique avec sangle",
       "medias": [
         "images/peson-fonctions.webp",
@@ -1012,8 +944,6 @@
       "nom": "Pare-soleil anti-éblouissement jour et nuit",
       "categorie": "Auto",
       "prix": 7500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Jour + nuit",
       "visible": true,
       "accroche": "Fini le soleil dans les yeux le jour et les phares aveuglants la nuit.",
@@ -1040,8 +970,6 @@
           "valeur": "Pince réglable sur le pare-soleil"
         }
       ],
-      "options": [],
-      "offres": [],
       "contenu": "1 pare-soleil double écran avec sa pince",
       "medias": [
         "images/visiere-voiture.webp",
@@ -1056,8 +984,6 @@
       "nom": "Hélicoptère parfum solaire",
       "categorie": "Auto",
       "prix": 7500,
-      "ancien_prix": null,
-      "lot": "",
       "badge": "Solaire",
       "visible": true,
       "accroche": "Au soleil, ses hélices tournent toutes seules et parfument ta voiture. Sans pile, sans fil.",
@@ -1089,7 +1015,6 @@
         "Noir",
         "Bleu"
       ],
-      "offres": [],
       "contenu": "1 hélicoptère parfum solaire avec sa recharge de parfum",
       "medias": [
         "images/helico-rouge-auto.webp",
