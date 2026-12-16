@@ -1,0 +1,1105 @@
+{
+  "whatsapp": "2250152604537",
+  "numero_affiche": "01 52 60 45 37",
+  "facebook": "",
+  "tiktok": "",
+  "annonce": "Paiement à la livraison · Livraison Abidjan 1 000 F · Hors Abidjan 1 500 F · Commande en 1 minute",
+  "livraison": [
+    {
+      "zone": "À Abidjan",
+      "detail": "Toutes les communes",
+      "prix": 1000,
+      "aide": "Ex : Yopougon Selmer, près de la pharmacie"
+    },
+    {
+      "zone": "Hors d'Abidjan",
+      "detail": "Bassam et intérieur du pays",
+      "prix": 1500,
+      "aide": "Ex : Bouaké, quartier Air France"
+    }
+  ],
+  "produits": [
+    {
+      "id": "moto",
+      "nom": "Moto tournante transformable",
+      "categorie": "Enfants",
+      "prix": 7500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Coup de cœur",
+      "visible": true,
+      "accroche": "Elle roule, tourne sur elle-même, s'ouvre en engin du futur et s'illumine de partout.",
+      "description": "Une moto jouet avec son pilote, qui se transforme : les roues s'écartent et la moto devient un engin futuriste. Elle tourne sur elle-même, ses roues et son avant s'allument en couleurs, avec de la musique. Sous la moto, une roue universelle lui permet de changer de direction toute seule quand elle touche un mur ou un meuble : l'enfant n'a rien à guider.",
+      "points": [
+        "Se transforme : les roues s'écartent en mode futuriste",
+        "Tourne sur elle-même à 360°",
+        "Lumières de couleur et musique : encore plus fun le soir",
+        "Change de direction toute seule devant un obstacle",
+        "Pilote intégré, look de moto de course"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Taille fermée",
+          "valeur": "22,5 × 9 × 13 cm"
+        },
+        {
+          "label": "Taille ouverte",
+          "valeur": "22,5 × 19 × 13 cm"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Blanc et orange"
+        }
+      ],
+      "options": [],
+      "contenu": "1 moto avec son pilote",
+      "medias": [
+        "images/moto-transformable.webp",
+        "images/moto-obstacles.webp",
+        "images/moto-dimensions.webp",
+        "images/moto-deux-modes.webp",
+        "images/moto-cascade.webp",
+        "images/moto-lumieres-son.webp"
+      ],
+      "offres": []
+    },
+    {
+      "id": "sport-tel",
+      "nom": "Élastique de sport avec support téléphone",
+      "categorie": "Sport",
+      "prix": 7900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Nouveau",
+      "visible": true,
+      "accroche": "Fais tes abdos à la maison et suis ta vidéo d'entraînement sur le support téléphone.",
+      "description": "Une barre d'abdos qui se fixe au sol par deux ventouses, avec des rouleaux en mousse pour bloquer les pieds et un élastique de traction avec poignée. En haut, un support tient ton téléphone face à toi : tu suis ta séance ou ta musique pendant l'effort. Elle se pose sur un carrelage ou un sol lisse, sans perceuse ni vis.",
+      "points": [
+        "Support téléphone réglable en haut de la barre",
+        "Double ventouse : tient bien sur sol lisse",
+        "Plusieurs exercices : abdos, bras, jambes, étirements",
+        "Rouleaux en mousse confortables pour les pieds",
+        "Élastique de traction avec poignée pour les bras",
+        "Hauteur réglable, se range facilement",
+        "Prend peu de place, idéal pour un studio"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Fixation",
+          "valeur": "2 ventouses à levier"
+        },
+        {
+          "label": "Sol conseillé",
+          "valeur": "Carrelage, sol lisse"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Noir ou gris"
+        }
+      ],
+      "options": [
+        "Noir",
+        "Gris"
+      ],
+      "contenu": "1 barre à ventouses avec support téléphone et élastique",
+      "medias": [
+        "images/elastique-support-noir.webp",
+        "images/elastique-support-gris.webp",
+        "images/elastique-exercices.webp",
+        "images/elastique-support-rose.webp"
+      ],
+      "offres": []
+    },
+    {
+      "id": "sport",
+      "nom": "Élastique de sport classique",
+      "categorie": "Sport",
+      "prix": 7900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "",
+      "visible": true,
+      "accroche": "La barre d'abdos à ventouses qui remplace la salle de sport, chez toi.",
+      "description": "Une barre d'abdos qui se fixe au sol par deux ventouses, avec des rouleaux en mousse pour bloquer les pieds pendant les relevés de buste et un élastique de traction avec poignée pour travailler les bras et le dos. Elle se pose sur un carrelage ou un sol lisse, sans perceuse ni vis.",
+      "points": [
+        "Double ventouse : tient bien sur sol lisse",
+        "Rouleaux en mousse confortables pour les pieds",
+        "Élastique de traction avec poignée pour les bras",
+        "Hauteur réglable",
+        "Se pose et se retire en quelques secondes"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Fixation",
+          "valeur": "2 ventouses à levier"
+        },
+        {
+          "label": "Sol conseillé",
+          "valeur": "Carrelage, sol lisse"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Noir ou gris"
+        }
+      ],
+      "options": [
+        "Noir",
+        "Gris"
+      ],
+      "contenu": "1 barre à ventouses avec élastique",
+      "medias": [
+        "images/elastique-noir.webp",
+        "images/elastique-noir-2.webp",
+        "images/elastique-gris.webp",
+        "images/elastique-noir-3.webp",
+        "images/elastique-rose.webp"
+      ],
+      "offres": []
+    },
+    {
+      "id": "sacs",
+      "nom": "Sacs de rangement blanc et noir",
+      "categorie": "Maison",
+      "prix": 9900,
+      "ancien_prix": null,
+      "lot": "Lot de 4 sacs",
+      "badge": "Lot de 4",
+      "visible": true,
+      "accroche": "4 sacs pied-de-poule pour ranger habits, draps et jouets proprement.",
+      "description": "Des sacs de rangement en tissu motif pied-de-poule blanc et noir, avec une poignée pour les tirer facilement de l'étagère. Ils tiennent droit grâce à leur fond rigide et se plient à plat quand tu ne les utilises pas. Parfait pour l'armoire, sous le lit ou la chambre des enfants.",
+      "points": [
+        "Lot de 4 sacs, soit moins de 2 500 F le sac",
+        "Grand format : 47 × 28 × 20 cm, 22 litres",
+        "Motif pied-de-poule élégant",
+        "Poignée pour les sortir facilement",
+        "Fond rigide : le sac tient droit",
+        "Se plie à plat pour le rangement",
+        "Pour habits, serviettes, jouets, livres ou le coffre de la voiture"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Dimensions",
+          "valeur": "47 × 28 × 20 cm"
+        },
+        {
+          "label": "Contenance",
+          "valeur": "22 litres par sac"
+        },
+        {
+          "label": "Un sac contient",
+          "valeur": "≈ 8 pantalons, 20 t-shirts ou 10 serviettes"
+        },
+        {
+          "label": "Couleur",
+          "valeur": "Blanc et noir"
+        },
+        {
+          "label": "Quantité",
+          "valeur": "4 sacs"
+        }
+      ],
+      "options": [],
+      "contenu": "4 sacs de rangement",
+      "medias": [
+        "images/sac-blanc-noir.webp",
+        "images/sac-blanc-noir-2.webp",
+        "images/sac-blanc-noir-pliable.webp",
+        "images/sac-blanc-noir-dimensions.webp",
+        "images/sac-blanc-noir-atouts.webp",
+        "images/sac-blanc-noir-usages.webp"
+      ],
+      "offres": []
+    },
+    {
+      "id": "sacs-gris",
+      "nom": "Sacs de rangement noir et gris",
+      "categorie": "Maison",
+      "prix": 9900,
+      "ancien_prix": null,
+      "lot": "Lot de 4 sacs",
+      "badge": "Lot de 4",
+      "visible": true,
+      "accroche": "4 sacs gris anthracite pour une armoire nette, rangée comme en boutique.",
+      "description": "Des sacs de rangement en tissu gris anthracite avec poignée marron. Tu ranges les pantalons, t-shirts et pagnes debout, côte à côte : tu vois tout d'un coup d'œil. Ils se plient à plat quand tu ne les utilises pas.",
+      "points": [
+        "Lot de 4 sacs, soit moins de 2 500 F le sac",
+        "Gris anthracite chic, poignée marron",
+        "Grande capacité : pantalons, t-shirts, serviettes",
+        "Solide : supporte du poids posé dessus",
+        "Lavable : se nettoie à l'eau",
+        "Range les habits debout, tout est visible",
+        "Se plie à plat pour le rangement"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Matière",
+          "valeur": "Tissu"
+        },
+        {
+          "label": "Entretien",
+          "valeur": "Lavable à l'eau"
+        },
+        {
+          "label": "Couleur",
+          "valeur": "Gris anthracite"
+        },
+        {
+          "label": "Quantité",
+          "valeur": "4 sacs"
+        }
+      ],
+      "options": [],
+      "contenu": "4 sacs de rangement",
+      "medias": [
+        "images/sac-gris-armoire.webp",
+        "images/sac-gris.webp",
+        "images/sac-gris-atouts.webp",
+        "images/sac-gris-details.webp"
+      ],
+      "offres": []
+    },
+    {
+      "id": "poubelle",
+      "nom": "Mini poubelle de voiture",
+      "categorie": "Auto",
+      "prix": 5500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "2 pour 9 000 F",
+      "visible": true,
+      "accroche": "Fini les papiers et bouteilles qui traînent dans la voiture.",
+      "description": "Une petite poubelle noire qui se glisse dans la portière ou à côté du siège. Un appui sur le couvercle et il s'ouvre, il se referme seul. Le couvercle s'ouvre aussi en entier pour la vider facilement. Elle se pose aussi derrière un siège ou près de la console, et elle est étanche : tu peux y vider un reste d'eau ou de jus.",
+      "points": [
+        "Prends-en 2 pour 9 000 F : une pour toi, une à offrir",
+        "Couvercle qui s'ouvre d'une pression",
+        "Se range dans la portière",
+        "Se place dans la portière, derrière un siège ou près de la console",
+        "Étanche : tu peux y vider un reste de boisson",
+        "Couvercle à clapet pour la vider vite",
+        "Noir discret, va dans toutes les voitures"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Couleur",
+          "valeur": "Noir"
+        },
+        {
+          "label": "Ouverture",
+          "valeur": "Pression + clapet"
+        }
+      ],
+      "options": [],
+      "contenu": "1 poubelle de voiture",
+      "medias": [
+        "images/poubelle-auto-portiere.webp",
+        "images/poubelle-auto.webp",
+        "images/poubelle-auto-ouverte.webp",
+        "images/poubelle-auto-emplacements.webp",
+        "images/poubelle-auto-boisson.webp"
+      ],
+      "offres": [
+        {
+          "label": "1 poubelle",
+          "qte": 1,
+          "prix": 5500
+        },
+        {
+          "label": "2 poubelles",
+          "qte": 2,
+          "prix": 9000
+        }
+      ]
+    },
+    {
+      "id": "rocket",
+      "nom": "Pistolet à bulles Rocket",
+      "categorie": "Enfants",
+      "prix": 5500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "2 pour 7 900 F",
+      "visible": true,
+      "accroche": "Un appui sur la gâchette et des centaines de bulles s'envolent, avec des lumières.",
+      "description": "Le pistolet à bulles Rocket a 40 trous : il envoie une vraie pluie de bulles d'un seul appui sur la gâchette. Un petit ventilateur intégré souffle les bulles, et des lumières de couleur s'allument à l'avant. Il est livré avec son plateau et une bouteille de liquide à bulles : l'enfant verse le liquide dans le plateau, trempe l'avant du pistolet et appuie. Parfait pour les anniversaires, les fêtes et les après-midis dans la cour.",
+      "points": [
+        "Prends-en 2 pour 7 900 F : un pour chaque enfant",
+        "40 trous : des centaines de bulles d'un coup",
+        "Lumières de couleur à l'avant",
+        "Facile : on trempe dans le plateau et on appuie",
+        "Liquide à bulles 50 ml et plateau inclus",
+        "Taille adaptée aux petites mains",
+        "Idéal pour les anniversaires et les fêtes"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Dimensions",
+          "valeur": "15,8 × 7,7 × 15,3 cm"
+        },
+        {
+          "label": "Nombre de trous",
+          "valeur": "40"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Bleu et jaune, ou rose et blanc"
+        },
+        {
+          "label": "Boîte",
+          "valeur": "16,5 × 9 × 16,5 cm"
+        }
+      ],
+      "options": [
+        "Bleu",
+        "Rose"
+      ],
+      "offres": [
+        {
+          "label": "1 pistolet",
+          "qte": 1,
+          "prix": 5500
+        },
+        {
+          "label": "2 pistolets",
+          "qte": 2,
+          "prix": 7900
+        }
+      ],
+      "contenu": "1 pistolet à bulles, 1 plateau, 1 bouteille de liquide à bulles 50 ml, dans sa boîte",
+      "medias": [
+        "images/bulles-duo.webp",
+        "images/bulles-main.webp",
+        "images/bulles-jet.webp",
+        "images/bulles-bleu-dimensions.webp",
+        "images/bulles-rose-dimensions.webp",
+        "images/bulles-ventilateur.webp",
+        "images/bulles-mode-emploi.webp"
+      ]
+    },
+    {
+      "id": "serpi",
+      "nom": "Serpillière magique à torsion",
+      "categorie": "Maison",
+      "prix": 3500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "3 pour 9 500 F",
+      "visible": true,
+      "accroche": "Tu l'essores en tournant le manche : tes mains ne touchent jamais l'eau sale.",
+      "description": "Une serpillière en fils torsadés avec manche en inox. Pour l'essorer, tu tournes le manche : la tête se tord et l'eau sort toute seule. Plus besoin de tordre le linge à la main.",
+      "points": [
+        "Prends-en 3 pour 9 500 F : une pour chaque pièce, ou à partager",
+        "Essorage par torsion, sans les mains",
+        "Les mains ne touchent pas l'eau sale",
+        "Manche en inox solide",
+        "Grosse tête en fils qui absorbe beaucoup",
+        "S'utilise humide ou à sec",
+        "Très absorbante, ne laisse pas de traces d'eau",
+        "Passe dans les coins et sous les meubles"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Manche",
+          "valeur": "Inox"
+        },
+        {
+          "label": "Tête",
+          "valeur": "Fils torsadés"
+        }
+      ],
+      "options": [],
+      "contenu": "1 tête de serpillière et 1 manche",
+      "medias": [
+        "images/serpilliere.webp",
+        "images/serpilliere-sans-mains.webp",
+        "images/serpilliere-essorage.webp",
+        "images/serpilliere-absorbante.webp",
+        "images/serpilliere-coins.webp",
+        "images/serpilliere-debout.webp",
+        "images/serpilliere-tete.webp",
+        "images/serpilliere-pieces.webp"
+      ],
+      "offres": [
+        {
+          "label": "1 serpillière",
+          "qte": 1,
+          "prix": 3500
+        },
+        {
+          "label": "3 serpillières",
+          "qte": 3,
+          "prix": 9500
+        }
+      ]
+    },
+    {
+      "id": "cosmo",
+      "nom": "Pistolet à bulles Cosmo",
+      "categorie": "Enfants",
+      "prix": null,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Anti-fuite",
+      "visible": true,
+      "accroche": "10 sorties de bulles, des lumières, et un réservoir qui ne coule pas même la tête en bas.",
+      "description": "Le pistolet à bulles Cosmo envoie une tempête de bulles par ses 10 sorties, d'un seul appui sur la gâchette. Son réservoir de liquide se visse sous le pistolet et il est étanche : l'enfant peut le retourner dans tous les sens sans que ça coule. Les habits et les mains restent propres, et le liquide à bulles ne tache pas, même quand on joue dans la maison. Des lumières bleues s'allument à l'avant et sur les côtés.",
+      "points": [
+        "10 sorties : des bulles en rafale d'un seul appui",
+        "Réservoir anti-fuite : se retourne à 360° sans couler",
+        "Pas de taches sur les habits ni dans la maison",
+        "Lumières bleues à l'avant et sur les côtés",
+        "Look spatial, deux couleurs au choix",
+        "Dès 3 ans"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Sorties de bulles",
+          "valeur": "10"
+        },
+        {
+          "label": "Âge",
+          "valeur": "Dès 3 ans"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Violet ou jaune"
+        },
+        {
+          "label": "Boîte",
+          "valeur": "17,2 × 7,4 × 15 cm"
+        }
+      ],
+      "options": [
+        "Violet",
+        "Jaune"
+      ],
+      "offres": [],
+      "contenu": "1 pistolet à bulles avec son réservoir de liquide, dans sa boîte",
+      "medias": [
+        "images/cosmo-jaune.webp",
+        "images/cosmo-violet.webp",
+        "images/cosmo-jaune-2.webp",
+        "images/cosmo-violet-2.webp",
+        "images/cosmo-interieur.webp",
+        "images/cosmo-anti-fuite.webp",
+        "images/cosmo-boite.webp"
+      ]
+    },
+    {
+      "id": "ardoise",
+      "nom": "Ardoise magique LCD",
+      "categorie": "Enfants",
+      "prix": 3500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "2 pour 4 900 F",
+      "visible": true,
+      "accroche": "L'enfant dessine et écrit autant qu'il veut, sans papier, sans craie, sans encre. Un bouton et tout s'efface.",
+      "description": "Une ardoise numérique de 8,5 pouces avec son stylet. L'enfant écrit et dessine en couleur sur l'écran, puis efface tout d'un seul appui sur le bouton. Pas de poussière de craie, pas d'encre, pas de papier gaspillé. Un interrupteur de verrouillage empêche d'effacer un dessin par erreur. Parfaite pour apprendre à écrire, faire des calculs, dessiner ou occuper les enfants en voiture.",
+      "points": [
+        "Prends-en 2 pour 4 900 F : une pour chaque enfant",
+        "Écriture en couleur sur fond noir",
+        "Un appui sur le bouton : tout s'efface",
+        "Verrouillage pour ne pas effacer par erreur",
+        "Pas de craie, pas d'encre, pas de poussière",
+        "Pile bouton remplaçable, dure très longtemps",
+        "Légère et résistante aux chutes"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Taille d'écran",
+          "valeur": "8,5 pouces"
+        },
+        {
+          "label": "Dimensions",
+          "valeur": "22,4 × 14,9 cm"
+        },
+        {
+          "label": "Pile",
+          "valeur": "CR2025 (remplaçable)"
+        },
+        {
+          "label": "Couleurs du cadre",
+          "valeur": "Selon le stock disponible"
+        }
+      ],
+      "options": [],
+      "offres": [
+        {
+          "label": "1 ardoise",
+          "qte": 1,
+          "prix": 3500
+        },
+        {
+          "label": "2 ardoises",
+          "qte": 2,
+          "prix": 4900
+        }
+      ],
+      "contenu": "1 ardoise LCD 8,5 pouces avec son stylet",
+      "medias": [
+        "images/ardoise-couleurs.webp",
+        "images/ardoise-dimensions.webp",
+        "images/ardoise-gamme.webp",
+        "images/ardoise-details.webp"
+      ]
+    },
+    {
+      "id": "corde",
+      "nom": "Corde à sauter",
+      "categorie": "Sport",
+      "prix": 2500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "",
+      "visible": true,
+      "accroche": "Le cardio le plus simple et le moins cher : 10 minutes par jour, à la maison ou dans la cour.",
+      "description": "Une corde à sauter légère avec des poignées en plastique faciles à tenir. Elle tourne vite et sans à-coups : idéale pour brûler des calories, travailler le souffle et l'endurance, ou s'échauffer avant le sport. Elle se range en boule dans un sac et s'emporte partout.",
+      "points": [
+        "Légère et rapide, tourne sans à-coups",
+        "Poignées faciles à tenir",
+        "Brûle des calories et travaille le souffle",
+        "Pour adultes et enfants",
+        "Se range dans un sac, s'emporte partout"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Poignées",
+          "valeur": "Plastique"
+        },
+        {
+          "label": "Corde",
+          "valeur": "PVC souple"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Selon le stock disponible"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 corde à sauter",
+      "medias": [
+        "images/corde-couleurs.webp",
+        "images/corde-noire.webp",
+        "images/corde-legere.webp",
+        "images/corde-sport.webp"
+      ]
+    },
+    {
+      "id": "gourde",
+      "nom": "Gourde pliable",
+      "categorie": "Sport",
+      "prix": 3900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Pliable",
+      "visible": true,
+      "accroche": "Elle se plie comme un accordéon et tient dans la poche quand elle est vide.",
+      "description": "Une gourde en silicone alimentaire qui se replie sur elle-même : pleine, c'est une vraie bouteille ; vide, elle devient toute petite et se glisse dans un sac ou une poche. Son bouchon est étanche, elle ne coule pas dans le sac. Elle ne casse pas si elle tombe et se lave facilement. Avec son mousqueton, on l'accroche au sac d'école, au sac de sport ou à la ceinture. Idéale pour l'école, le sport, le travail et les voyages.",
+      "points": [
+        "Se plie : prend 3 fois moins de place vide",
+        "Bouchon étanche : ne coule pas dans le sac",
+        "Silicone alimentaire, sans goût",
+        "Incassable : résiste aux chutes",
+        "Mousqueton pour l'accrocher au sac",
+        "Pour l'école, le sport, le travail et les voyages"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Matière",
+          "valeur": "Silicone alimentaire"
+        },
+        {
+          "label": "Fermeture",
+          "valeur": "Bouchon étanche"
+        },
+        {
+          "label": "Accessoire",
+          "valeur": "Mousqueton"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Selon le stock disponible"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 gourde pliable avec son bouchon et son mousqueton",
+      "medias": [
+        "images/gourde-terrain.webp",
+        "images/gourde-couleurs.webp",
+        "images/gourde-gamme.webp",
+        "images/gourde-pliee.webp",
+        "images/gourde-solide.webp",
+        "images/gourde-anti-fuite.webp",
+        "images/gourde-bleue.webp",
+        "images/gourde-jaune-bleu.webp",
+        "images/gourde-bouchon.webp",
+        "images/gourde-toutes.webp"
+      ]
+    },
+    {
+      "id": "cartable",
+      "nom": "Sac à dos enfant coque rigide",
+      "categorie": "Enfants",
+      "prix": 6500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "4 modèles",
+      "visible": true,
+      "accroche": "Le petit sac à dos qui donne envie d'aller à l'école : coque solide, dessins rigolos, léger sur le dos.",
+      "description": "Un sac à dos pour les petits, avec une coque rigide et brillante qui protège les affaires et garde sa forme. Il s'essuie d'un coup de chiffon quand il est sale. Les bretelles sont réglables et la poignée du haut permet de l'accrocher ou de le porter à la main. Parfait pour la maternelle, le goûter, les sorties ou les petits voyages. 4 dessins au choix : le chat astronaute, le dino de l'espace, l'escargot ou l'océan.",
+      "points": [
+        "Coque rigide : protège les affaires et garde sa forme",
+        "S'essuie facilement, toujours propre",
+        "Léger, adapté aux petits dos",
+        "Bretelles réglables et poignée",
+        "Fermeture éclair double curseur",
+        "4 dessins rigolos au choix"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Type",
+          "valeur": "Sac à dos à coque rigide"
+        },
+        {
+          "label": "Pour",
+          "valeur": "Maternelle et petits enfants"
+        },
+        {
+          "label": "Modèles",
+          "valeur": "Chat astronaute, Dino, Escargot, Océan"
+        }
+      ],
+      "options": [
+        "Chat astronaute",
+        "Dino espace",
+        "Escargot",
+        "Océan"
+      ],
+      "offres": [],
+      "contenu": "1 sac à dos enfant",
+      "medias": [
+        "images/cartable-chat.webp",
+        "images/cartable-dino.webp",
+        "images/cartable-escargot.webp",
+        "images/cartable-ocean.webp"
+      ]
+    },
+    {
+      "id": "renne",
+      "nom": "Gourde enfant Petit Renne",
+      "categorie": "Enfants",
+      "prix": 2900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "",
+      "visible": true,
+      "accroche": "La gourde à cornes de renne que les enfants adorent porter à l'école.",
+      "description": "Une gourde transparente pour enfant avec un bouchon en forme de tête de renne et une étoile. Un appui sur l'étoile et le bouchon s'ouvre, la paille sort. Elle a une bandoulière colorée pour la porter en travers, à l'école ou en promenade. Le corps transparent montre ce qu'il reste à boire, et chaque gourde a son petit dessin : lapin, ourson, dino, astronaute… Plusieurs couleurs disponibles.",
+      "points": [
+        "Bouchon renne qui s'ouvre d'un appui sur l'étoile",
+        "Paille intégrée, facile pour les petits",
+        "Bandoulière réglable pour la porter en travers",
+        "Transparente : on voit ce qu'il reste à boire",
+        "Dessins mignons et couleurs gaies",
+        "Parfaite pour l'école et les sorties"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Ouverture",
+          "valeur": "Bouton étoile + paille"
+        },
+        {
+          "label": "Portage",
+          "valeur": "Bandoulière réglable"
+        },
+        {
+          "label": "Couleurs et dessins",
+          "valeur": "Selon le stock disponible"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 gourde avec paille et bandoulière",
+      "medias": [
+        "images/renne-couleurs.webp",
+        "images/renne-gamme.webp",
+        "images/renne-ouverte.webp",
+        "images/renne-pastel.webp",
+        "images/renne-duo.webp",
+        "images/renne-verte.webp",
+        "images/renne-bleue.webp",
+        "images/renne-blanche.webp"
+      ]
+    },
+    {
+      "id": "ecrin",
+      "nom": "Écrin Cœur Surprise + bague offerte",
+      "categorie": "Cadeaux",
+      "prix": 9000,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Bague offerte",
+      "visible": true,
+      "accroche": "Un cœur fermé. Un appui sur le bouton doré, et la bague sort toute seule. Le moment qu'elle n'oubliera jamais.",
+      "description": "Un écrin en forme de cœur taillé comme un diamant, brillant et élégant. Quand tu appuies sur le petit bouton doré, la bague glisse et apparaît comme par magie : parfait pour une demande en mariage, des fiançailles, un anniversaire ou la Saint-Valentin. La bague est offerte avec l'écrin : une bague fantaisie brillante, avec une grosse pierre au centre et de petites pierres tout autour. Le tout est livré dans une jolie boîte cadeau blanche. Prends 2 écrins pour le mariage : un pour chaque alliance.",
+      "points": [
+        "La bague sort toute seule d'un appui sur le bouton",
+        "Bague fantaisie brillante offerte",
+        "Écrin cœur taillé diamant, très élégant",
+        "Livré dans une boîte cadeau blanche",
+        "Pour demande en mariage, fiançailles, anniversaire",
+        "2 écrins pour le mariage : un pour chaque bague"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Dimensions de l'écrin",
+          "valeur": "8,5 × 8 × 3,6 cm"
+        },
+        {
+          "label": "Ouverture",
+          "valeur": "Bouton poussoir, la bague sort seule"
+        },
+        {
+          "label": "Bague",
+          "valeur": "Bague fantaisie offerte"
+        },
+        {
+          "label": "Couleurs de l'écrin",
+          "valeur": "Rouge, vert, noir ou blanc"
+        }
+      ],
+      "options": [
+        "Rouge",
+        "Vert",
+        "Noir",
+        "Blanc"
+      ],
+      "offres": [
+        {
+          "label": "1 écrin + 1 bague (fiançailles)",
+          "qte": 1,
+          "prix": 9000
+        },
+        {
+          "label": "2 écrins + 2 bagues (mariage)",
+          "qte": 2,
+          "prix": 15000
+        }
+      ],
+      "contenu": "1 écrin cœur, 1 bague offerte, 1 boîte cadeau",
+      "medias": [
+        "images/ecrin-bague.webp",
+        "images/ecrin-noir-rouge.webp",
+        "images/ecrin-couleurs.webp",
+        "images/ecrin-rouge-vert.webp",
+        "images/ecrin-boite.webp",
+        "images/ecrin-dimensions.webp",
+        "images/bague-eclat.webp",
+        "images/bague-or-rose.webp",
+        "images/bague-doigts.webp",
+        "images/bague-portee.webp",
+        "images/bague-main.webp"
+      ]
+    },
+    {
+      "id": "tableau",
+      "nom": "Tableau magique lumineux 3D",
+      "categorie": "Enfants",
+      "prix": 5500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Lumineux",
+      "visible": true,
+      "accroche": "L'enfant dessine sur un tableau transparent qui s'allume, et ses dessins brillent en 3D avec les lunettes.",
+      "description": "Un tableau de dessin transparent posé sur un socle lumineux. L'enfant glisse un modèle derrière le tableau, repasse les traits avec les feutres fluo, puis allume la lumière : les couleurs brillent comme des néons. Avec les lunettes 3D, les dessins sortent du tableau. Un coup de chiffon et tout s'efface, on recommence autant qu'on veut. Il développe la créativité et la concentration, loin des écrans de téléphone.",
+      "points": [
+        "Le dessin s'allume et brille comme un néon",
+        "Effet 3D avec les lunettes fournies",
+        "Modèles à recopier : facile même pour les petits",
+        "Feutres effaçables : un chiffon et on recommence",
+        "Coins arrondis, sans danger",
+        "Occupe les enfants loin du téléphone"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Tableau",
+          "valeur": "16 × 13,5 cm"
+        },
+        {
+          "label": "Boîte",
+          "valeur": "28 × 20,5 × 4 cm"
+        },
+        {
+          "label": "Âge",
+          "valeur": "Dès 3 ans"
+        },
+        {
+          "label": "Piles",
+          "valeur": "2 piles (non incluses)"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 tableau transparent, 1 socle lumineux, 4 feutres fluo effaçables, 3 modèles à dessiner, 1 paire de lunettes 3D, 1 chiffon",
+      "medias": [
+        "images/tableau3d-kit.webp",
+        "images/tableau3d-fille.webp",
+        "images/tableau3d-garcon.webp",
+        "images/tableau3d-contenu.webp",
+        "images/tableau3d-mode-emploi.webp",
+        "images/tableau3d-dimensions.webp"
+      ]
+    },
+    {
+      "id": "support",
+      "nom": "Support téléphone magnétique 3 en 1",
+      "categorie": "Maison",
+      "prix": 4900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "2 pour 7 500 F",
+      "visible": true,
+      "accroche": "Anneau pour tenir ton téléphone, pied pour le poser, aimant pour le coller au frigo. Tout en un.",
+      "description": "Un support aimanté qui se fixe au dos du téléphone. L'anneau en silicone doux passe au doigt pour tenir le téléphone d'une main sans le faire tomber. Le pied se déplie pour poser le téléphone sur une table et regarder une vidéo ou passer un appel vidéo. Grâce à l'aimant des deux côtés, il se colle aussi sur le frigo, une porte en métal ou une surface en fer : pratique en cuisine ou pendant le sport. Il tourne à 360° et ses petits boutons cliquables occupent les mains nerveuses.",
+      "points": [
+        "Prends-en 2 pour 7 500 F : un pour toi, un pour ton/ta chéri(e)",
+        "Anneau en silicone doux : tient le téléphone d'une main",
+        "Pied dépliable : pose le téléphone sur la table",
+        "Aimant double face : se colle au frigo et au métal",
+        "Tourne à 360°",
+        "Boutons cliquables anti-stress"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Fixation",
+          "valeur": "Magnétique"
+        },
+        {
+          "label": "Rotation",
+          "valeur": "360°"
+        },
+        {
+          "label": "Couleurs",
+          "valeur": "Blanc nacré ou noir graphite"
+        },
+        {
+          "label": "Compatibilité",
+          "valeur": "iPhone MagSafe ; autres téléphones avec coque ou plaque magnétique"
+        }
+      ],
+      "options": [
+        "Noir graphite",
+        "Blanc nacré"
+      ],
+      "offres": [
+        {
+          "label": "1 support",
+          "qte": 1,
+          "prix": 4900
+        },
+        {
+          "label": "2 supports",
+          "qte": 2,
+          "prix": 7500
+        }
+      ],
+      "contenu": "1 support téléphone magnétique",
+      "medias": [
+        "images/support-aimant.webp",
+        "images/support-noir.webp",
+        "images/support-blanc.webp",
+        "images/support-anneau.webp",
+        "images/support-multifonction.webp"
+      ]
+    },
+    {
+      "id": "tapis",
+      "nom": "Tapis antidérapant tableau de bord",
+      "categorie": "Auto",
+      "prix": 4900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "4 en 1",
+      "visible": true,
+      "accroche": "Ton téléphone, tes clés, ta monnaie : tout reste en place sur le tableau de bord, même dans les virages.",
+      "description": "Un tapis en silicone antidérapant qui se pose sur le tableau de bord de la voiture. Son support intégré tient le téléphone debout pour suivre le GPS ou répondre en mains libres. Les compartiments gardent les clés, la monnaie, les cartes et un deuxième téléphone sans qu'ils glissent, même dans les virages et les dos-d'âne. Il porte aussi des chiffres pour afficher ton numéro de téléphone quand tu stationnes. Il se lave à l'eau et ne laisse pas de trace.",
+      "points": [
+        "Ne glisse pas, même dans les virages",
+        "Support intégré pour le téléphone (GPS, appels)",
+        "Compartiments pour clés, monnaie et cartes",
+        "Chiffres pour afficher ton numéro au stationnement",
+        "Silicone lavable à l'eau, sans colle ni trace",
+        "Va dans toutes les voitures"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Dimensions",
+          "valeur": "25,5 × 18 cm"
+        },
+        {
+          "label": "Matière",
+          "valeur": "Silicone antidérapant"
+        },
+        {
+          "label": "Couleur",
+          "valeur": "Noir et rouge"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 tapis antidérapant avec support téléphone",
+      "medias": [
+        "images/tapis-usage.webp",
+        "images/tapis-voiture.webp",
+        "images/tapis-dimensions.webp",
+        "images/tapis-support.webp",
+        "images/tapis-texture.webp"
+      ]
+    },
+    {
+      "id": "peson",
+      "nom": "Peson électronique bagages 50 kg",
+      "categorie": "Maison",
+      "prix": 4900,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Jusqu'à 50 kg",
+      "visible": true,
+      "accroche": "Pèse ta valise avant l'aéroport et ne paie plus jamais d'excédent de bagages.",
+      "description": "Une balance électronique de poche : tu accroches la sangle à la poignée de la valise, du sac ou du colis, tu soulèves, et le poids s'affiche sur l'écran lumineux. Elle pèse jusqu'à 50 kg. Le poids reste affiché même quand tu reposes la valise. Idéale pour les voyages en avion, mais aussi pour peser les colis, les sacs de riz, de charbon ou les marchandises à vendre. Elle est légère et tient dans la poche.",
+      "points": [
+        "Pèse jusqu'à 50 kg",
+        "Écran lumineux, lisible même la nuit",
+        "Le poids reste affiché après la pesée",
+        "Bouton tare et changement kg / lb",
+        "Arrêt automatique pour économiser la pile",
+        "Pour valises, colis, sacs de riz, marchandises"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Charge maximale",
+          "valeur": "50 kg"
+        },
+        {
+          "label": "Écran",
+          "valeur": "LCD rétroéclairé"
+        },
+        {
+          "label": "Unités",
+          "valeur": "kg et lb"
+        },
+        {
+          "label": "Fonctions",
+          "valeur": "Tare, verrouillage du poids, arrêt automatique"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 peson électronique avec sangle",
+      "medias": [
+        "images/peson-fonctions.webp",
+        "images/peson-duo.webp",
+        "images/peson-atouts.webp",
+        "images/peson-seul.webp"
+      ]
+    },
+    {
+      "id": "visiere",
+      "nom": "Pare-soleil anti-éblouissement jour et nuit",
+      "categorie": "Auto",
+      "prix": 7500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Jour + nuit",
+      "visible": true,
+      "accroche": "Fini le soleil dans les yeux le jour et les phares aveuglants la nuit.",
+      "description": "Un pare-soleil à double écran qui se clipse sur le pare-soleil d'origine de ta voiture, sans outil. L'écran foncé coupe le soleil qui éblouit le matin et en fin d'après-midi. L'écran jaune, pour la nuit, réduit l'éblouissement des phares des voitures d'en face et rend la route plus nette. Tu baisses l'écran dont tu as besoin, et tu relèves les deux quand tu n'en as pas besoin. Il va dans toutes les voitures.",
+      "points": [
+        "Écran foncé contre le soleil le jour",
+        "Écran jaune contre les phares la nuit",
+        "Se clipse sur le pare-soleil, sans outil",
+        "Pince réglable : va dans toutes les voitures",
+        "Chaque écran se baisse et se relève séparément",
+        "Conduite plus sûre et moins fatigante"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Largeur des écrans",
+          "valeur": "32 cm"
+        },
+        {
+          "label": "Écrans",
+          "valeur": "1 foncé (jour) + 1 jaune (nuit)"
+        },
+        {
+          "label": "Fixation",
+          "valeur": "Pince réglable sur le pare-soleil"
+        }
+      ],
+      "options": [],
+      "offres": [],
+      "contenu": "1 pare-soleil double écran avec sa pince",
+      "medias": [
+        "images/visiere-voiture.webp",
+        "images/visiere-jour-nuit.webp",
+        "images/visiere-route.webp",
+        "images/visiere-pose.webp",
+        "images/visiere-seule.webp"
+      ]
+    },
+    {
+      "id": "helico",
+      "nom": "Hélicoptère parfum solaire",
+      "categorie": "Auto",
+      "prix": 7500,
+      "ancien_prix": null,
+      "lot": "",
+      "badge": "Solaire",
+      "visible": true,
+      "accroche": "Au soleil, ses hélices tournent toutes seules et parfument ta voiture. Sans pile, sans fil.",
+      "description": "Un petit hélicoptère en métal brillant posé sur un socle avec un panneau solaire. Dès qu'il y a de la lumière, les hélices se mettent à tourner toutes seules et diffusent le parfum dans la voiture. La nuit, le parfum continue de sortir doucement par les petites fentes du socle. Pas de pile à changer, pas de câble : il se pose sur le tableau de bord et c'est tout. C'est à la fois une déco qui attire tous les regards et un désodorisant qui garde ta voiture agréable.",
+      "points": [
+        "Hélices qui tournent toutes seules au soleil",
+        "Énergie solaire : pas de pile, pas de câble",
+        "Parfume la voiture jour et nuit",
+        "Hélicoptère en métal, finition brillante",
+        "Moteur silencieux",
+        "Belle déco qui attire les regards"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Dimensions",
+          "valeur": "11 × 6 × 5 cm"
+        },
+        {
+          "label": "Énergie",
+          "valeur": "Panneau solaire"
+        },
+        {
+          "label": "Couleurs du socle",
+          "valeur": "Rouge, noir ou bleu"
+        }
+      ],
+      "options": [
+        "Rouge",
+        "Noir",
+        "Bleu"
+      ],
+      "offres": [],
+      "contenu": "1 hélicoptère parfum solaire avec sa recharge de parfum",
+      "medias": [
+        "images/helico-rouge-auto.webp",
+        "images/helico-noir.webp",
+        "images/helico-bleu.webp",
+        "images/helico-soleil.webp",
+        "images/helico-jour-nuit.webp",
+        "images/helico-moteur.webp",
+        "images/helico-conducteur.webp",
+        "images/helico-rouge.webp",
+        "images/helico-dimensions.webp"
+      ]
+    }
+  ]
+}

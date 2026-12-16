@@ -1,0 +1,70 @@
+media:
+  input: images
+  output: images
+content:
+  - name: boutique
+    label: Boutique BABIZNESS
+    type: file
+    path: data/boutique.json
+    format: json
+    fields:
+      - name: whatsapp
+        label: Numéro WhatsApp des commandes (format 225XXXXXXXXXX, sans + ni espace)
+        type: string
+      - name: numero_affiche
+        label: Numéro affiché aux clients (ex. 07 00 00 00 00)
+        type: string
+      - name: facebook
+        label: Lien de la page Facebook
+        type: string
+      - name: tiktok
+        label: Lien du compte TikTok
+        type: string
+      - name: annonce
+        label: Bandeau défilant en haut (sépare les phrases par ·)
+        type: string
+      - name: livraison
+        label: Zones et frais de livraison
+        type: object
+        list: true
+        fields:
+          - { name: zone, label: Zone, type: string }
+          - { name: detail, label: Détail, type: string }
+          - { name: prix, label: Prix (F), type: number }
+          - { name: aide, label: Exemple affiché dans la case lieu exact, type: string }
+      - name: produits
+        label: Produits
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "Lien court de la page (1 mot en minuscules, ex. lampe → site/#lampe)", type: string, required: true }
+          - { name: nom, label: Nom, type: string, required: true }
+          - name: categorie
+            label: Catégorie
+            type: string
+          - { name: prix, label: "Prix (F) — obligatoire, sinon l'article est caché", type: number }
+          - { name: ancien_prix, label: "Ancien prix barré (F) — optionnel", type: number }
+          - { name: lot, label: "Lot (ex. Lot de 4 sacs)", type: string }
+          - { name: badge, label: "Badge sur la photo (ex. Nouveau)", type: string }
+          - { name: visible, label: Afficher sur le site, type: boolean, default: true }
+          - { name: accroche, label: Phrase d'accroche, type: text }
+          - { name: description, label: Description, type: text }
+          - { name: points, label: Points forts, type: string, list: true }
+          - name: caracteristiques
+            label: Caractéristiques
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Nom, type: string }
+              - { name: valeur, label: Valeur, type: string }
+          - { name: options, label: "Couleurs au choix (laisser vide si aucune)", type: string, list: true }
+          - { name: contenu, label: Dans le colis, type: string }
+          - name: offres
+            label: "Offres par lot (ex. 2 pour 9 000 F) — laisser vide si aucune"
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Texte (ex. 2 poubelles)", type: string }
+              - { name: qte, label: Nombre d'articles, type: number }
+              - { name: prix, label: Prix de l'offre (F), type: number }
+          - { name: medias, label: "Photos, GIF ou vidéos MP4 (la 1re est la photo principale)", type: file, list: true }

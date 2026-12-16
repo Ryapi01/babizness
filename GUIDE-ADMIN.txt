@@ -1,0 +1,19 @@
+BABIZNESS – GUIDE ADMIN
+
+Modifier le site : app.pagescms.org > Sign in with GitHub > dépôt babizness > Boutique BABIZNESS.
+
+AJOUTER UN ARTICLE : Produits > Add an entry. Remplis le lien court (1 mot court en minuscules, sans accent, unique : ex. lampe donne le lien du site + #lampe), le nom, la catégorie, le prix, les textes, puis ajoute les photos dans Photos/vidéos. Clique sur Save. Le site se met à jour en 1 à 2 minutes.
+MODIFIER : clique sur l'article, change ce que tu veux, Save.
+SUPPRIMER : clique sur la corbeille de l'article. Pour le cacher seulement, décoche « Afficher sur le site ».
+PRIX : obligatoire. Un article sans prix n'apparaît pas.
+OFFRE PAR LOT : dans Offres par lot, ajoute par ex. « 1 poubelle / 1 / 5500 » puis « 2 poubelles / 2 / 9000 ».
+CARROUSEL : automatique. Il montre les 6 derniers articles ajoutés, le plus récent en premier (avec l'étiquette Nouveau). Ajoute toujours un nouvel article en bas de la liste Produits. La 1re photo de l'article sert d'image.
+
+PHOTOS ET VIDÉOS
+- Photos carrées de préférence, en JPG ou WEBP, moins de 300 Ko.
+- Pour une animation, préfère une vidéo MP4 courte (5 à 10 s, sans son, moins de 2 Mo) à un GIF : c'est 5 à 10 fois plus léger. Elle tourne en boucle comme un GIF.
+- Noms de fichiers sans accents ni apostrophes (ex. lampe-led-1.webp).
+
+SÉCURITÉ
+- Le site n'a ni compte client ni base de données : il n'y a rien à pirater côté site.
+- La seule porte d'entrée est ton compte GitHub : active la double authentification (Settings > Password and authentication).
