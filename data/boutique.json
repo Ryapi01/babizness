@@ -187,6 +187,7 @@
       ],
       "contenu": "4 sacs de rangement",
       "medias": [
+        "images/sacs-promo.webp",
         "images/sac-blanc-noir.webp",
         "images/sac-blanc-noir-2.webp",
         "images/sac-blanc-noir-pliable.webp",
@@ -234,6 +235,7 @@
       ],
       "contenu": "4 sacs de rangement",
       "medias": [
+        "images/sacs-gris-promo.webp",
         "images/sac-gris-armoire.webp",
         "images/sac-gris.webp",
         "images/sac-gris-atouts.webp",
@@ -282,6 +284,7 @@
         }
       ],
       "medias": [
+        "images/poubelle-promo.webp",
         "images/poubelle-auto-portiere.webp",
         "images/poubelle-auto.webp",
         "images/poubelle-auto-ouverte.webp",
@@ -395,6 +398,7 @@
         }
       ],
       "medias": [
+        "images/serpi-promo.webp",
         "images/serpilliere.webp",
         "images/serpilliere-sans-mains.webp",
         "images/serpilliere-essorage.webp",
