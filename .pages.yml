@@ -20,6 +20,12 @@ content:
       - name: tiktok
         label: Lien du compte TikTok
         type: string
+      - name: pixel_facebook
+        label: ID du Pixel Facebook (chiffres uniquement)
+        type: string
+      - name: suivi_url
+        label: Lien du suivi des commandes (Google Apps Script)
+        type: string
       - name: annonce
         label: Bandeau défilant en haut (sépare les phrases par ·)
         type: string

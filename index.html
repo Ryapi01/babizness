@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://www.facebook.com; media-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://connect.facebook.net; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.facebook.com https://connect.facebook.net; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Babizness – Boutique en ligne</title>
 <meta name="claude:search" content="Boutique en ligne Babizness : articles pour la maison, le sport, les enfants et la voiture, avec carrousel animé, fiches produits détaillées, panier et commande envoyée sur WhatsApp. Design clair et minimaliste, blanc et orange, pensé pour le mobile. Site e-commerce sans compte client, paiement à la livraison.">
@@ -405,7 +405,7 @@ const sbo=new IntersectionObserver(es=>es.forEach(e=>$('#sb').classList.toggle('
 function route(){
  const h=decodeURIComponent(location.hash.slice(1)),p=byId(h);
  sbo.disconnect();
- if(p){document.body.classList.add('vp');renderProd(p);scrollTo(0,0);document.title=p.nom+' – Babizness';sbo.observe($('#buy'))}
+ if(p){document.body.classList.add('vp');renderProd(p);try{window.fbq&&fbq('track','ViewContent',{content_name:p.nom,value:p.prix,currency:'XOF'})}catch(e){}scrollTo(0,0);document.title=p.nom+' – Babizness';sbo.observe($('#buy'))}
  else{const was=document.body.classList.contains('vp');document.body.classList.remove('vp');$('#sb').classList.remove('on');document.title='Babizness – Boutique en ligne';
   if(h==='boutique'){$('#boutique').scrollIntoView({behavior:was?'auto':'smooth'})}else if(was)scrollTo(0,0)}
 }
@@ -463,7 +463,7 @@ function recap(){
  $('#osend').href=waLink(msg());
 }
 function openOrder(items,fromCart){
- ord={items,fromCart};zone=-1;
+ ord={items,fromCart};zone=-1;try{window.fbq&&fbq('track','InitiateCheckout')}catch(e){}
  const Z=D.livraison||[],s=sub(items);
  $('#ord').innerHTML=`<div class="grip"></div>
  <div class="shh"><button type="button" class="x" id="obk" aria-label="Retour" style="visibility:hidden">‹</button><span class="stn" id="stn">Étape 1 sur 4</span><button class="x" data-x aria-label="Fermer">×</button></div>
@@ -507,6 +507,7 @@ $('#ord').addEventListener('click',e=>{
  if(t.id==='osend'){
   if(zone<0){e.preventDefault();return}
   recap();
+  track();
   if(ord.fromCart){cart=[];save();count()}
   setTimeout(()=>{$('#ord').innerHTML=`<div class="done"><b>${I.chk}</b><h2>Dernière étape</h2><p style="color:var(--mut)">Ton message est prêt dans WhatsApp. Appuie sur la <b style="display:inline;width:auto;height:auto;background:none;color:var(--wa);animation:none">flèche verte ➤</b> pour l'envoyer. Si WhatsApp ne s'est pas ouvert, appuie ici :</p><a class="btn bw send" href="${esc(t.href)}" target="_blank" rel="noopener noreferrer">${I.wa}Ouvrir WhatsApp</a><button class="btn bl send" data-x>Continuer mes achats</button></div>`},400);
  }
@@ -522,6 +523,21 @@ function clean(p){
  return{id:p.id,nom:String(p.nom||''),categorie:String(p.categorie||''),prix:typeof p.prix==='number'&&p.prix>0?p.prix:null,ancien_prix:typeof p.ancien_prix==='number'&&p.ancien_prix>0?p.ancien_prix:null,lot:String(p.lot||''),badge:String(p.badge||''),accroche:String(p.accroche||''),description:String(p.description||''),contenu:String(p.contenu||''),
   points:arr(p.points).map(String).filter(Boolean),caracteristiques:arr(p.caracteristiques).filter(c=>c&&c.label),options:arr(p.options).map(String).filter(Boolean),offres:arr(p.offres).filter(o=>o&&typeof o.prix==='number'&&o.prix>0&&Number.isInteger(o.qte)&&o.qte>0).map(o=>({label:String(o.label||''),qte:o.qte,prix:o.prix})),medias:arr(p.medias).filter(okMedia)};
 }
+function track(){
+ const z=D.livraison[zone],s=sub(ord.items),tot=s+(z?z.prix:0);
+ const arts=lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return (o?o.label:c.q+' x')+' '+p.nom+(c.opt?' ('+c.opt+')':'')}).join(' + ');
+ try{if(window.fbq)fbq('track','Purchase',{value:tot,currency:'XOF',content_name:arts})}catch(e){}
+ const u=String(D.suivi_url||'');
+ if(/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u)){
+  const b=new URLSearchParams({articles:arts,total:String(tot),zone:z?z.zone:'',lieu:$('#olx').value.trim(),numero:$('#otl').value.trim()});
+  try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:b})}catch(e){}
+ }
+}
+function pixel(id){
+ if(!/^\d{6,20}$/.test(String(id||'')))return;
+ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init',String(id));fbq('track','PageView');
+}
 function init(d){
  D=d||{};P=(Array.isArray(D.produits)?D.produits:[]).map(clean).filter(Boolean);
  D.livraison=(Array.isArray(D.livraison)?D.livraison:[]).filter(z=>z&&z.zone&&typeof z.prix==='number');
@@ -533,6 +549,7 @@ function init(d){
  if(okUrl(D.facebook,/^https:\/\/(www\.|m\.|web\.)?(facebook\.com|fb\.me)\//)){$('#ffb').href=D.facebook;$('#ffb').hidden=false}
  if(okUrl(D.tiktok,/^https:\/\/(www\.)?tiktok\.com\//)){$('#ftk').href=D.tiktok;$('#ftk').hidden=false}
  $('#yr').textContent=new Date().getFullYear();
+ pixel(D.pixel_facebook);
  renderHome();count();route();reveal();
 }
 addEventListener('hashchange',route);
