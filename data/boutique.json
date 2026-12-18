@@ -248,12 +248,12 @@
       "nom": "Mini poubelle de voiture",
       "categorie": "Auto",
       "prix": 5500,
-      "badge": "2 pour 9 000 F",
+      "badge": "2 pour 9 900 F",
       "visible": true,
       "accroche": "Fini les papiers et bouteilles qui traînent dans la voiture.",
       "description": "Une petite poubelle noire qui se glisse dans la portière ou à côté du siège. Un appui sur le couvercle et il s'ouvre, il se referme seul. Le couvercle s'ouvre aussi en entier pour la vider facilement. Elle se pose aussi derrière un siège ou près de la console, et elle est étanche : tu peux y vider un reste d'eau ou de jus.",
       "points": [
-        "Prends-en 2 pour 9 000 F : une pour toi, une à offrir",
+        "Prends-en 2 pour 9 900 F : une pour toi, une à offrir",
         "Couvercle qui s'ouvre d'une pression",
         "Se range dans la portière",
         "Se place dans la portière, derrière un siège ou près de la console",
@@ -281,7 +281,7 @@
         {
           "label": "2 poubelles",
           "qte": 2,
-          "prix": 9000
+          "prix": 9900
         }
       ],
       "medias": [
@@ -361,12 +361,12 @@
       "nom": "Serpillière magique à torsion",
       "categorie": "Maison",
       "prix": 3500,
-      "badge": "3 pour 9 500 F",
+      "badge": "3 pour 9 900 F",
       "visible": true,
       "accroche": "Tu l'essores en tournant le manche : tes mains ne touchent jamais l'eau sale.",
       "description": "Une serpillière en fils torsadés avec manche en inox. Pour l'essorer, tu tournes le manche : la tête se tord et l'eau sort toute seule. Plus besoin de tordre le linge à la main.",
       "points": [
-        "Prends-en 3 pour 9 500 F : une pour chaque pièce, ou à partager",
+        "Prends-en 3 pour 9 900 F : une pour chaque pièce, ou à partager",
         "Essorage par torsion, sans les mains",
         "Les mains ne touchent pas l'eau sale",
         "Manche en inox solide",
@@ -395,7 +395,7 @@
         {
           "label": "3 serpillières",
           "qte": 3,
-          "prix": 9500
+          "prix": 9900
         }
       ],
       "medias": [
@@ -1031,6 +1031,93 @@
         "images/helico-conducteur.webp",
         "images/helico-rouge.webp",
         "images/helico-dimensions.webp"
+      ]
+    },
+    {
+      "id": "siege-rangement",
+      "nom": "Bouche-fente de siège auto avec rangement",
+      "categorie": "Auto",
+      "prix": 5500,
+      "badge": "Nouveau",
+      "visible": true,
+      "accroche": "Plus jamais ton téléphone, tes clés ou ta monnaie qui tombent entre le siège et la console.",
+      "description": "Une bande souple qui se glisse dans l'espace entre le siège et la console centrale. Elle bouche la fente où tombent le téléphone, les clés, les pièces et les cartes, et elle offre en plus des petits rangements pour les garder à portée de main. Elle suit le siège quand tu l'avances ou le recules, et laisse un passage pour la ceinture de sécurité. Pas de colle ni de vis : tu la poses en quelques secondes.",
+      "points": [
+        "Bouche la fente entre le siège et la console",
+        "Rangements pour téléphone, clés, écouteurs, monnaie",
+        "Laisse le passage pour la ceinture de sécurité",
+        "Bouge avec le siège quand tu le règles",
+        "Matière souple qui épouse la forme du siège",
+        "Se pose en quelques secondes, sans colle ni outil",
+        "Va dans la plupart des voitures, 4x4 et camions"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Couleur",
+          "valeur": "Noir"
+        },
+        {
+          "label": "Matière",
+          "valeur": "Souple, aspect cuir grainé"
+        },
+        {
+          "label": "Pose",
+          "valeur": "Se glisse entre siège et console"
+        }
+      ],
+      "contenu": "Bandes de rangement pour siège (comme sur les photos)",
+      "medias": [
+        "images/siege-rangement-usage.webp",
+        "images/siege-rangement-cles.webp",
+        "images/siege-rangement-ceinture.webp",
+        "images/siege-rangement-pose.webp",
+        "images/siege-rangement-souple.webp",
+        "images/siege-rangement-voitures.webp"
+      ]
+    },
+    {
+      "id": "bracelet-tel",
+      "nom": "Bracelet support téléphone rotatif 360°",
+      "categorie": "Sport",
+      "prix": 4900,
+      "badge": "Nouveau",
+      "visible": true,
+      "accroche": "Ton téléphone sur le poignet ou le bras : mains libres pour courir, rouler ou travailler.",
+      "description": "Un bracelet élastique réglable avec un support en silicone qui tient fermement le téléphone. Le support tourne à 360° : tu passes du portrait au paysage pour voir ton GPS, ta musique ou ton chrono. Il se détache du bracelet en un geste. Tu le portes au poignet, à l'avant-bras ou sur le haut du bras, pour le sport, le vélo, la moto ou le travail.",
+      "points": [
+        "Mains libres : le téléphone reste visible sur ton bras",
+        "Rotation à 360° : portrait ou paysage",
+        "Support amovible, se détache en un geste",
+        "Bracelet élastique réglable avec scratch",
+        "Poignet, avant-bras ou haut du bras",
+        "Pour la course, le vélo, la moto, le travail",
+        "Téléphones de 4 à 7 pouces"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Écrans compatibles",
+          "valeur": "4 à 7 pouces"
+        },
+        {
+          "label": "Tour de bras",
+          "valeur": "38 à 53 cm"
+        },
+        {
+          "label": "Rotation",
+          "valeur": "360°"
+        }
+      ],
+      "contenu": "1 bracelet élastique et 1 support téléphone en silicone",
+      "medias": [
+        "images/bracelet-tel-poignet.webp",
+        "images/bracelet-tel-velo.webp",
+        "images/bracelet-tel-rotation.webp",
+        "images/bracelet-tel-bras.webp",
+        "images/bracelet-tel-amovible.webp",
+        "images/bracelet-tel-verrou.webp",
+        "images/bracelet-tel-pieces.webp",
+        "images/bracelet-tel-dimensions.webp",
+        "images/bracelet-tel-compatible.webp"
       ]
     }
   ]
