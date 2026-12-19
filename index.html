@@ -476,7 +476,7 @@ function openOrder(items,fromCart){
    <div class="zs" role="radiogroup" aria-label="Zone de livraison">${Z.map((z,i)=>`<button type="button" role="radio" aria-checked="false" data-z="${i}">${ZI[i%2]}<span>${esc(z.zone)}<small>${esc(z.detail)}</small></span><b>${fmt(z.prix)}</b></button>`).join('')}</div>
   </div>
   <div class="st" data-s="2">
-   <h2 class="q">Ton numéro de téléphone</h2><p class="qs">On t'appelle pour confirmer la livraison.</p>
+   <h2 class="q">Ton numéro de téléphone</h2><p class="qs">On t'appelle pour confirmer la livraison ou t'aider à finir ta commande.</p>
    <input id="otl" type="tel" inputmode="numeric" autocomplete="tel" placeholder="07 00 00 00 00" maxlength="20" aria-label="Ton numéro de téléphone" class="big"><div class="er" id="etl"></div>
    <button type="button" class="btn bo send" data-n="3">Suivant</button>
   </div>
@@ -496,7 +496,16 @@ function openOrder(items,fromCart){
  step=1;openSh($('#ord'));
 }
 function okTel(){const tl=$('#otl'),dg=tl.value.replace(/\D/g,''),ok=dg.length>=8&&dg.length<=13;tl.classList.toggle('bad',!ok);$('#etl').textContent=ok?'':'Écris ton numéro (10 chiffres).';if(!ok)tl.focus();return ok}
-function next(n){if(n===3&&!okTel())return;go(n)}
+const ORIG=/[?&]fbclid=/.test(location.search)?'Facebook':/[?&]ttclid=/.test(location.search)?'TikTok':'Autre';
+function gsend(o){
+ const u=String(D.suivi_url||'');
+ if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u))return;
+ try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({...o,origine:ORIG})}).catch(()=>{})}catch(e){}
+}
+function arts(){return lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return (o?o.label:c.q+' x')+' '+p.nom+(c.opt?' ('+c.opt+')':'')}).join(' + ')}
+let vu='';
+function prospect(){const z=D.livraison[zone],a=arts(),n=$('#otl').value.trim();if(vu===n+a)return;vu=n+a;gsend({type:'prospect',articles:a,total:String(sub(ord.items)+(z?z.prix:0)),zone:z?z.zone:'',numero:n})}
+function next(n){if(n===3){if(!okTel())return;prospect()}go(n)}
 $('#ord').addEventListener('input',e=>{if(e.target.id==='otl'&&e.target.value.replace(/\D/g,'').length>=8){e.target.classList.remove('bad');$('#etl').textContent=''}});
 $('#ord').addEventListener('submit',e=>e.preventDefault());
 $('#ord').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();next(step+1)}});
@@ -527,13 +536,9 @@ function clean(p){
 }
 function track(){
  const z=D.livraison[zone],s=sub(ord.items),tot=s+(z?z.prix:0);
- const arts=lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return (o?o.label:c.q+' x')+' '+p.nom+(c.opt?' ('+c.opt+')':'')}).join(' + ');
- try{if(window.fbq)fbq('track','Purchase',{value:tot,currency:'XOF',content_name:arts})}catch(e){}
- const u=String(D.suivi_url||'');
- if(/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u)){
-  const b=new URLSearchParams({articles:arts,total:String(tot),zone:z?z.zone:'',lieu:$('#olx').value.trim(),numero:$('#otl').value.trim()});
-  try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:b})}catch(e){}
- }
+ const a=arts();
+ try{if(window.fbq)fbq('track','Purchase',{value:tot,currency:'XOF',content_name:a})}catch(e){}
+ gsend({type:'valide',articles:a,total:String(tot),zone:z?z.zone:'',lieu:$('#olx').value.trim(),numero:$('#otl').value.trim()});
 }
 function pixel(id){
  if(!/^\d{6,20}$/.test(String(id||'')))return;
