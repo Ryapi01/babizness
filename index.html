@@ -511,7 +511,7 @@ function vendeuse(){
 function gsend(o){
  const u=String(D.suivi_url||'');
  if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u))return;
- try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({...o,origine:ORIG+(VEND?' · '+VEND:'')})}).catch(()=>{})}catch(e){}
+ try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({...o,origine:ORIG,vendeuse:VEND||'Christelle'})}).catch(()=>{})}catch(e){}
 }
 function arts(){return lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return (o?o.label:c.q+' x')+' '+p.nom+(c.opt?' ('+c.opt+')':'')}).join(' + ')}
 let vu='';
