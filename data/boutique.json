@@ -1178,6 +1178,57 @@
         "images/egouttoir-legumes.webp",
         "images/egouttoir-seul.webp"
       ]
+    },
+    {
+      "id": "batteuse",
+      "nom": "Batteuse manuelle semi-automatique",
+      "categorie": "Maison",
+      "prix": 4500,
+      "badge": "2 pour 6 500 F",
+      "visible": true,
+      "accroche": "Tu appuies, elle tourne toute seule : tes œufs sont battus en quelques secondes, sans électricité.",
+      "description": "Un fouet en inox à poussoir : tu appuies sur le manche et la tête tourne d'elle-même grâce à son ressort. Tu bats les œufs pour l'omelette, le lait, la sauce, la pâte à crêpes ou le café mousseux, vite et sans fatigue du poignet. Pas de pile ni de courant, donc aucun souci de délestage. Il se rince en un instant.",
+      "points": [
+        "Prends-en 2 pour 6 500 F : une pour toi, une à offrir",
+        "Tu appuies, la tête tourne toute seule",
+        "Sans pile ni électricité",
+        "Œufs, omelette, lait, sauces, pâte à crêpes",
+        "Inox solide, ne rouille pas",
+        "Se rince en quelques secondes",
+        "Petite, se range dans un tiroir"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Longueur",
+          "valeur": "24,6 cm"
+        },
+        {
+          "label": "Tête",
+          "valeur": "6 × 4,4 cm"
+        },
+        {
+          "label": "Matière",
+          "valeur": "Inox"
+        }
+      ],
+      "contenu": "1 batteuse manuelle en inox",
+      "offres": [
+        {
+          "label": "1 batteuse",
+          "qte": 1,
+          "prix": 4500
+        },
+        {
+          "label": "2 batteuses",
+          "qte": 2,
+          "prix": 6500
+        }
+      ],
+      "medias": [
+        "images/batteuse-oeufs.webp",
+        "images/batteuse-tete.webp",
+        "images/batteuse-dimensions.webp"
+      ]
     }
   ]
 }
