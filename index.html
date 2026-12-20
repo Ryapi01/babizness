@@ -341,7 +341,7 @@ function renderHome(){
  const a=esc(D.annonce||'Paiement à la livraison').split('·').map(s=>`<span>${s.trim()}</span>`).join('');
  $('#ann').innerHTML=a+a+a+a;
  const COL=['#ff6a00','#16181d','#1f5f8b','#0f766e','#5b4636','#9d174d'];
- const S=P.slice().reverse().filter(p=>p.medias[0]&&!isVid(p.medias[0])).slice(0,6);
+ const S=P.slice().reverse().filter(p=>p.medias[0]&&!isVid(p.medias[0])).slice(0,10);
  $('#trk').innerHTML=S.map((p,i)=>`<a class="sl${i?'':' act'}" style="background:${COL[i%COL.length]}" href="#${esc(p.id)}" aria-label="${esc(p.nom)}"><div class="tx">${i===0?'<span class="nw">Nouveau</span>':''}<h2>${esc(p.nom)}</h2><p>${esc(p.accroche)}</p><span class="px">${p.offres.length>1?'Dès '+fmt(Math.min(...p.offres.map(o=>o.prix))):fmt(p.prix)}</span><span class="btn go">Je découvre</span></div><figure>${med(p.medias[0],'',i>0)}</figure></a>`).join('');
  $('#dots').innerHTML=S.map((s,i)=>`<button aria-label="Diapo ${i+1}" class="${i?'':'on'}"></button>`).join('');
  const cats=['Tout',...new Set(P.map(p=>p.categorie).filter(Boolean))];
