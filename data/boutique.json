@@ -1,6 +1,18 @@
 {
   "whatsapp": "2250152604537",
   "numero_affiche": "01 52 60 45 37",
+  "vendeuses": {
+    "christelle": {
+      "nom": "Christelle",
+      "whatsapp": "2250152604537",
+      "numero_affiche": "01 52 60 45 37"
+    },
+    "adriana": {
+      "nom": "Adriana",
+      "whatsapp": "2250100693677",
+      "numero_affiche": "01 00 69 36 77"
+    }
+  },
   "facebook": "https://www.facebook.com/share/1A1ecYw7Rc/",
   "pixel_facebook": "1870440437127359",
   "suivi_url": "https://script.google.com/macros/s/AKfycbzkVUAcDVjSvixi-0siuOkQX0NMxt2tSZVbDuFRAsjca2fzz8lDVK7_ms57Crh9bQpo/exec",

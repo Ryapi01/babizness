@@ -498,10 +498,20 @@ function openOrder(items,fromCart){
 }
 function okTel(){const tl=$('#otl'),dg=tl.value.replace(/\D/g,''),ok=dg.length>=8&&dg.length<=13;tl.classList.toggle('bad',!ok);$('#etl').textContent=ok?'':'Écris ton numéro (10 chiffres).';if(!ok)tl.focus();return ok}
 const ORIG=/[?&]fbclid=/.test(location.search)?'Facebook':/[?&]ttclid=/.test(location.search)?'TikTok':'Autre';
+let VEND='';
+function vendeuse(){
+ const V=D.vendeuses&&typeof D.vendeuses==='object'?D.vendeuses:{},ok=k=>typeof k==='string'&&Object.prototype.hasOwnProperty.call(V,k)&&V[k]&&/^\d{8,15}$/.test(String(V[k].whatsapp||'').replace(/\D/g,''));
+ const q=(new URLSearchParams(location.search).get('v')||'').toLowerCase(),now=Date.now(),J30=30*864e5;
+ let s=null;try{s=JSON.parse(localStorage.getItem('bzv')||'null')}catch(e){}
+ if(!(s&&ok(s.k)&&now-s.t<J30))s=null;
+ if(!s&&ok(q)){s={k:q,t:now};try{localStorage.setItem('bzv',JSON.stringify(s))}catch(e){}}
+ if(!s)return;
+ const v=V[s.k];VEND=String(v.nom||s.k);WA=String(v.whatsapp).replace(/\D/g,'');if(v.numero_affiche)D.numero_affiche=String(v.numero_affiche);
+}
 function gsend(o){
  const u=String(D.suivi_url||'');
  if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u))return;
- try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({...o,origine:ORIG})}).catch(()=>{})}catch(e){}
+ try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({...o,origine:ORIG+(VEND?' · '+VEND:'')})}).catch(()=>{})}catch(e){}
 }
 function arts(){return lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return (o?o.label:c.q+' x')+' '+p.nom+(c.opt?' ('+c.opt+')':'')}).join(' + ')}
 let vu='';
@@ -551,6 +561,7 @@ function init(d){
  D.livraison=(Array.isArray(D.livraison)?D.livraison:[]).filter(z=>z&&z.zone&&typeof z.prix==='number');
  cart=cart.filter(c=>c&&byId(c.id)&&Number.isInteger(c.q)&&c.q>0).map(c=>({id:c.id,opt:String(c.opt||''),q:Math.min(20,c.q),o:Number.isInteger(c.o)&&byId(c.id).offres[c.o]?c.o:-1}));
  WA=String(D.whatsapp||'').replace(/\D/g,'');
+ vendeuse();
  const wl=waLink('Bonjour Babizness, j\'ai une question.');
  $('#hwa').href=wl;$('#fwa').href=wl;
  if(D.numero_affiche)$('#fwat').textContent='WhatsApp '+D.numero_affiche;
