@@ -351,11 +351,19 @@ function renderHome(){
 }
 
 function setupCar(){
- const t=$('#trk'),sl=[...t.children],ds=[...$('#dots').children];if(!sl.length)return;
+ const t=$('#trk'),sl=[...t.children],ds=[...$('#dots').children],n=sl.length;if(!n)return;
  let cur=0;
- const go=i=>{cur=(i+sl.length)%sl.length;t.scrollTo({left:cur*t.clientWidth,behavior:'smooth'})};
- const mark=()=>{const i=Math.round(t.scrollLeft/t.clientWidth);if(i===cur&&sl[i].classList.contains('act'))return;cur=i;sl.forEach((s,k)=>s.classList.toggle('act',k===i));ds.forEach((d,k)=>d.classList.toggle('on',k===i))};
- let st;t.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(mark,60)},{passive:true});
+ if(n>1){const a=sl[n-1].cloneNode(true),b=sl[0].cloneNode(true);[a,b].forEach(c=>{c.classList.remove('act');c.setAttribute('aria-hidden','true');c.tabIndex=-1;c.dataset.cl=1});t.prepend(a);t.append(b)}
+ const all=[...t.children],off=n>1?1:0,W=()=>t.clientWidth||1;
+ const jump=p=>{t.style.scrollSnapType='none';t.scrollLeft=p*W();void t.offsetWidth;t.style.scrollSnapType=''};
+ jump(off);
+ const go=i=>{t.scrollTo({left:(i+off)*W(),behavior:'smooth'})};
+ const mark=()=>{let p=Math.round(t.scrollLeft/W());
+  if(n>1&&p===0){p=n;jump(p)}else if(n>1&&p===n+1){p=1;jump(p)}
+  const i=Math.min(n-1,Math.max(0,p-off));cur=i;
+  all.forEach((s,k)=>s.classList.toggle('act',k===p));ds.forEach((d,k)=>d.classList.toggle('on',k===i))};
+ let st;t.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(mark,110)},{passive:true});
+ addEventListener('resize',()=>jump(cur+off));
  ds.forEach((d,k)=>d.addEventListener('click',()=>{go(k);restart()}));
  $('#pv').onclick=()=>{go(cur-1);restart()};$('#nx').onclick=()=>{go(cur+1);restart()};
  const restart=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)timer=setInterval(()=>{if(!document.hidden&&!document.body.classList.contains('vp'))go(cur+1)},4500)};
