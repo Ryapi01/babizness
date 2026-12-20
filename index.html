@@ -399,7 +399,7 @@ function renderProd(p){
  if($('#qm')){$('#qm').onclick=()=>{cq=Math.max(1,cq-1);$('#qv').textContent=cq};$('#qp').onclick=()=>{cq=Math.min(20,cq+1);$('#qv').textContent=cq}}
  const of=$('#ofs');if(of)[...of.children].forEach((b,i)=>b.onclick=()=>{cof=i;[...of.children].forEach(x=>x.classList.toggle('on',x===b));$('#sbp').textContent=fmt(p.offres[i].prix)});
  $('#buy').onclick=$('#sbb').onclick=()=>openOrder([{id:p.id,opt:co,q:cq,o:cof}],false);
- $('#add').onclick=()=>{const f=cart.find(c=>c.id===p.id&&c.opt===co&&c.o===cof);if(f)f.q=Math.min(20,f.q+cq);else cart.push({id:p.id,opt:co,q:cq,o:cof});save();count(true);toast('Ajouté au panier')};
+ $('#add').onclick=()=>{const f=cart.find(c=>c.id===p.id&&c.opt===co&&c.o===cof);if(f)f.q=Math.min(20,f.q+cq);else cart.push({id:p.id,opt:co,q:cq,o:cof});save();count(true);toast('Ajouté au panier');try{window.fbq&&fbq('track','AddToCart',{content_ids:[p.id],content_type:'product',content_name:p.nom,value:p.prix||0,currency:'XOF'})}catch(e){}};
  reveal();
 }
 
@@ -407,7 +407,7 @@ const sbo=new IntersectionObserver(es=>es.forEach(e=>$('#sb').classList.toggle('
 function route(){
  const h=decodeURIComponent(location.hash.slice(1)),p=byId(h);
  sbo.disconnect();
- if(p){document.body.classList.add('vp');renderProd(p);try{window.fbq&&fbq('track','ViewContent',{content_name:p.nom,value:p.prix,currency:'XOF'})}catch(e){}scrollTo(0,0);document.title=p.nom+' – Babizness';sbo.observe($('#buy'))}
+ if(p){document.body.classList.add('vp');renderProd(p);try{window.fbq&&fbq('track','ViewContent',{content_ids:[p.id],content_type:'product',content_name:p.nom,value:p.prix||0,currency:'XOF'})}catch(e){}scrollTo(0,0);document.title=p.nom+' – Babizness';sbo.observe($('#buy'))}
  else{const was=document.body.classList.contains('vp');document.body.classList.remove('vp');$('#sb').classList.remove('on');document.title='Babizness – Boutique en ligne';
   if(h==='boutique'){$('#boutique').scrollIntoView({behavior:was?'auto':'smooth'})}else if(was)scrollTo(0,0)}
 }
@@ -419,6 +419,7 @@ function openSh(el){closeSh(true);openEl=el;el.classList.add('on');$('#ov').clas
 function closeSh(keep){if(openEl)openEl.classList.remove('on');openEl=null;if(!keep){$('#ov').classList.remove('on');document.body.style.overflow=''}}
 
 const lines=items=>items.map(c=>({c,p:byId(c.id)})).filter(x=>x.p);
+const pxc=items=>{const L=lines(items);return{content_ids:L.map(({p})=>p.id),contents:L.map(({c,p})=>({id:p.id,quantity:c.q*((p.offres[c.o]||{}).qte||1)})),content_type:'product',num_items:L.length,value:sub(items),currency:'XOF'}};
 const lp=(c,p)=>{const o=p.offres[c.o];return (o?o.prix:p.prix)*c.q};
 const sub=items=>lines(items).reduce((s,{c,p})=>s+lp(c,p),0);
 
@@ -465,7 +466,7 @@ function recap(){
  $('#osend').href=waLink(msg());
 }
 function openOrder(items,fromCart){
- ord={items,fromCart};zone=-1;try{window.fbq&&fbq('track','InitiateCheckout')}catch(e){}
+ ord={items,fromCart};zone=-1;try{window.fbq&&fbq('track','InitiateCheckout',pxc(items))}catch(e){}
  const Z=D.livraison||[],s=sub(items);
  $('#ord').innerHTML=`<div class="grip"></div>
  <div class="shh"><button type="button" class="x" id="obk" aria-label="Retour" style="visibility:hidden">‹</button><span class="stn" id="stn">Étape 1 sur 4</span><button class="x" data-x aria-label="Fermer">×</button></div>
@@ -537,7 +538,7 @@ function clean(p){
 function track(){
  const z=D.livraison[zone],s=sub(ord.items),tot=s+(z?z.prix:0);
  const a=arts();
- try{if(window.fbq)fbq('track','Purchase',{value:tot,currency:'XOF',content_name:a})}catch(e){}
+ try{if(window.fbq)fbq('track','Purchase',Object.assign(pxc(ord.items),{value:tot,content_name:a}))}catch(e){}
  gsend({type:'valide',articles:a,total:String(tot),zone:z?z.zone:'',lieu:$('#olx').value.trim(),numero:$('#otl').value.trim()});
 }
 function pixel(id){
