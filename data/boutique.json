@@ -104,10 +104,7 @@
           "valeur": "Noir ou gris"
         }
       ],
-      "options": [
-        "Noir",
-        "Gris"
-      ],
+      "options": [],
       "contenu": "1 barre à ventouses avec support téléphone et élastique",
       "medias": [
         "images/elastique-support-noir.webp",
@@ -145,10 +142,7 @@
           "valeur": "Noir ou gris"
         }
       ],
-      "options": [
-        "Noir",
-        "Gris"
-      ],
+      "options": [],
       "contenu": "1 barre à ventouses avec élastique",
       "medias": [
         "images/elastique-noir.webp",
