@@ -16,7 +16,7 @@
   "facebook": "https://www.facebook.com/share/1A1ecYw7Rc/",
   "pixel_facebook": "1870440437127359",
   "suivi_url": "https://script.google.com/macros/s/AKfycbzkVUAcDVjSvixi-0siuOkQX0NMxt2tSZVbDuFRAsjca2fzz8lDVK7_ms57Crh9bQpo/exec",
-  "annonce": "Paiement à la livraison · Livraison Abidjan 1 000 F · Hors Abidjan 1 500 F · Commande en 1 minute",
+  "annonce": "Paiement à la livraison · Livraison Abidjan 1 000 F · Bassam et Bingerville 1 500 F · Intérieur 2 000 F · Commande en 1 minute",
   "livraison": [
     {
       "zone": "À Abidjan",
@@ -25,9 +25,15 @@
       "aide": "Ex : Yopougon Selmer, près de la pharmacie"
     },
     {
-      "zone": "Hors d'Abidjan",
-      "detail": "Bassam- bingerville et intérieur du pays",
+      "zone": "Bassam ou Bingerville",
+      "detail": "Livraison à Grand-Bassam et Bingerville",
       "prix": 1500,
+      "aide": "Ex : Bingerville, cité Feh Kessé"
+    },
+    {
+      "zone": "Intérieur du pays",
+      "detail": "Expédition dans toute la Côte d'Ivoire",
+      "prix": 2000,
       "aide": "Ex : Bouaké, quartier Air France"
     }
   ],
