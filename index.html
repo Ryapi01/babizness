@@ -355,14 +355,19 @@ function setupCar(){
  let cur=0;
  if(n>1){const a=sl[n-1].cloneNode(true),b=sl[0].cloneNode(true);[a,b].forEach(c=>{c.classList.remove('act');c.setAttribute('aria-hidden','true');c.tabIndex=-1;c.dataset.cl=1});t.prepend(a);t.append(b)}
  const all=[...t.children],off=n>1?1:0,W=()=>t.clientWidth||1;
- const jump=p=>{t.style.scrollSnapType='none';t.scrollLeft=p*W();void t.offsetWidth;t.style.scrollSnapType=''};
+ const jump=p=>{t.style.scrollSnapType='none';t.scrollTo({left:p*W(),behavior:'instant'});void t.offsetWidth;requestAnimationFrame(()=>{t.style.scrollSnapType=''})};
  jump(off);
  const go=i=>{t.scrollTo({left:(i+off)*W(),behavior:'smooth'})};
- const mark=()=>{let p=Math.round(t.scrollLeft/W());
+ let touching=false;
+ const mark=()=>{if(touching)return;let p=Math.round(t.scrollLeft/W());
   if(n>1&&p===0){p=n;jump(p)}else if(n>1&&p===n+1){p=1;jump(p)}
   const i=Math.min(n-1,Math.max(0,p-off));cur=i;
   all.forEach((s,k)=>s.classList.toggle('act',k===p));ds.forEach((d,k)=>d.classList.toggle('on',k===i))};
- let st;t.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(mark,110)},{passive:true});
+ let st;t.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(mark,160)},{passive:true});
+ if('onscrollend' in window)t.addEventListener('scrollend',()=>{clearTimeout(st);mark()});
+ t.addEventListener('touchstart',()=>{touching=true;clearInterval(timer)},{passive:true});
+ const tend=()=>{touching=false;clearTimeout(st);st=setTimeout(mark,160);restart()};
+ t.addEventListener('touchend',tend,{passive:true});t.addEventListener('touchcancel',tend,{passive:true});
  addEventListener('resize',()=>jump(cur+off));
  ds.forEach((d,k)=>d.addEventListener('click',()=>{go(k);restart()}));
  $('#pv').onclick=()=>{go(cur-1);restart()};$('#nx').onclick=()=>{go(cur+1);restart()};
