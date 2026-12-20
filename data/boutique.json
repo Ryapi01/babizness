@@ -1120,6 +1120,64 @@
         "images/bracelet-tel-dimensions.webp",
         "images/bracelet-tel-compatible.webp"
       ]
+    },
+    {
+      "id": "egouttoir",
+      "nom": "Égouttoir à vaisselle pliable",
+      "categorie": "Maison",
+      "prix": 4500,
+      "badge": "2 pour 6 500 F",
+      "visible": true,
+      "accroche": "Il sèche ta vaisselle sur le comptoir, puis se plie à plat pour se ranger partout.",
+      "description": "Un égouttoir en plastique et silicone qui se déplie en bac pour faire sécher assiettes, bols, verres et couverts. Les picots tiennent les assiettes debout, le compartiment à couverts garde cuillères, fourchettes et spatules bien rangées, et l'eau s'écoule par les trous du fond. Quand tu n'en as pas besoin, il s'écrase à 5 cm d'épaisseur et se glisse dans un placard. Il sert aussi de bassine pour laver tes fruits et légumes.",
+      "points": [
+        "Prends-en 2 pour 6 500 F : un pour toi, un à offrir",
+        "Se plie à plat (5 cm) : prend presque pas de place",
+        "Picots pour tenir les assiettes debout",
+        "Compartiment à couverts et ustensiles",
+        "Trous d'écoulement : la vaisselle sèche vite",
+        "Sert aussi pour laver fruits et légumes",
+        "Se lave facilement à l'eau"
+      ],
+      "caracteristiques": [
+        {
+          "label": "Dimensions",
+          "valeur": "34 × 28 × 10 cm"
+        },
+        {
+          "label": "Plié",
+          "valeur": "5 cm d'épaisseur"
+        },
+        {
+          "label": "Couleur",
+          "valeur": "Blanc et gris"
+        }
+      ],
+      "contenu": "1 égouttoir pliable avec son compartiment à couverts",
+      "offres": [
+        {
+          "label": "1 égouttoir",
+          "qte": 1,
+          "prix": 4500
+        },
+        {
+          "label": "2 égouttoirs",
+          "qte": 2,
+          "prix": 6500
+        }
+      ],
+      "medias": [
+        "images/egouttoir-assiettes.webp",
+        "images/egouttoir-couverts.webp",
+        "images/egouttoir-legumes-eau.webp",
+        "images/egouttoir-cuisine.webp",
+        "images/egouttoir-plie.webp",
+        "images/egouttoir-usages.webp",
+        "images/egouttoir-couleurs.webp",
+        "images/egouttoir-dimensions.webp",
+        "images/egouttoir-legumes.webp",
+        "images/egouttoir-seul.webp"
+      ]
     }
   ]
 }
