@@ -478,7 +478,8 @@ function recap(){
  $('#orc').innerHTML=lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return `<div class="it"><img src="${src(p.medias[0]||'')}" alt=""><div><b>${esc(p.nom)}</b><br><small>${o?esc(o.label)+(c.q>1?' × '+c.q:''):'Quantité : '+c.q}${c.opt?' · '+esc(c.opt):''}</small></div><b>${fmt(lp(c,p))}</b></div>`}).join('')+
  (z.expedition?`<div class="exp"><b>🚌 Expédition par car</b>À l'intérieur du pays, l'envoi se fait par car. Après ta commande, nous t'envoyons le numéro de paiement. Dès que le paiement est reçu, on expédie ton colis par car.</div>`:'')+`<div class="tot"><div><span>Livraison ${esc(z.zone)}</span><span>${fmt(z.prix)}</span></div><div class="tx"><span>Numéro</span><span>${esc($('#otl').value.trim())}</span></div><div class="tx"><span>Lieu</span><span>${esc(lx||'par vocal')}</span></div><div class="g"><span>Total à payer</span><span>${fmt(s+z.prix)}</span></div></div>`;
  $('#osend').href=waLink(msg());
- if($('#onote'))$('#onote').textContent=z.expedition?'La commande part sur WhatsApp. On t\'envoie le numéro de paiement, puis on expédie.':'La commande part sur WhatsApp. Tu paies quand tu reçois.';
+ if($('#onote'))$('#onote').textContent=z.expedition?'La commande part sur WhatsApp. On t\'appelle, puis tu paies la totalité avant l\'envoi du colis au car.':'La commande part sur WhatsApp. Tu paies quand tu reçois.';
+ if($('#owarn')){const n=String(D.numero_affiche||'');$('#owarn').hidden=!z.expedition;$('#owarn').textContent='⚠️ Attention aux arnaques : seul le '+n+' peut t\'appeler pour ta commande. Si un autre numéro t\'appelle ou te demande de l\'argent, ne paie pas et préviens-nous sur WhatsApp au '+n+'.'}
 }
 function openOrder(items,fromCart){
  ord={items,fromCart};zone=-1;try{window.fbq&&fbq('track','InitiateCheckout',pxc(items))}catch(e){}
@@ -507,6 +508,7 @@ function openOrder(items,fromCart){
    <div id="orc"></div>
    <a class="btn bw send" id="osend" href="#" target="_blank" rel="noopener noreferrer">${I.chk.replace('<svg','<svg width="20" height="20"')}Valider la commande</a>
    <p class="note" id="onote">La commande part sur WhatsApp. Tu paies quand tu reçois.</p>
+   <p id="owarn" hidden style="margin-top:10px;padding:10px 12px;border-radius:10px;background:#fff3e0;border:1px solid #ffb74d;color:#7a3e00;font-size:14px;line-height:1.4;font-weight:600"></p>
   </div>
  </form>`;
  step=1;openSh($('#ord'));
