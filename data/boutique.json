@@ -382,6 +382,56 @@
    ]
   },
   {
+   "id": "bulles-cool",
+   "nom": "Pistolet à bulles Cool",
+   "categorie": "Enfants",
+   "prix": 5500,
+   "badge": "Nouveau",
+   "visible": true,
+   "accroche": "Un appui et une tempête de bulles sort des 10 trous, avec des lumières bleues.",
+   "description": "Le pistolet à bulles Cool a un look de pistolet spatial que les enfants adorent. Son flacon de liquide se visse sous le pistolet : pas besoin de tremper dans un plateau, l'enfant appuie sur la gâchette et les bulles sortent en continu par les 10 trous. Des lumières bleues s'allument sur le côté et à l'avant. Le liquide est doux et ne laisse pas de taches, on peut donc jouer aussi à l'intérieur. Idéal pour les anniversaires, les fêtes et les après-midis dans la cour.",
+   "points": [
+    "10 trous : une pluie de bulles en continu",
+    "Un seul appui sur la gâchette, sans tremper",
+    "Flacon de liquide vissé sous le pistolet",
+    "Lumières bleues sur le côté et à l'avant",
+    "Liquide doux, sans taches à l'intérieur",
+    "Look de pistolet spatial, 2 couleurs au choix",
+    "Dès 3 ans"
+   ],
+   "caracteristiques": [
+    {
+     "label": "Nombre de trous",
+     "valeur": "10"
+    },
+    {
+     "label": "Couleurs",
+     "valeur": "Violet et blanc, ou jaune et blanc"
+    },
+    {
+     "label": "Âge",
+     "valeur": "Dès 3 ans"
+    },
+    {
+     "label": "Boîte",
+     "valeur": "17,2 × 7,4 × 15 cm"
+    }
+   ],
+   "options": [
+    "Violet",
+    "Jaune"
+   ],
+   "contenu": "1 pistolet à bulles avec son flacon, dans sa boîte",
+   "medias": [
+    "images/bulles-cool-violet.webp",
+    "images/bulles-cool-puissance.webp",
+    "images/bulles-cool-jaune.webp",
+    "images/bulles-cool-style.webp",
+    "images/bulles-cool-interieur.webp",
+    "images/bulles-cool-boite.webp"
+   ]
+  },
+  {
    "id": "serpi",
    "nom": "Serpillière magique à torsion",
    "categorie": "Maison",
