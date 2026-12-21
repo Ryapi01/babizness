@@ -152,9 +152,10 @@ header .w{display:flex;align-items:center;justify-content:space-between;height:6
 .steps div{background:var(--o2);border-radius:22px;padding:22px}
 .steps b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--o);color:#fff;font-size:18px;margin-bottom:12px}
 .steps h3{font-size:19px;margin-bottom:4px}.steps p{margin:0;color:var(--mut)}
-.fees{margin-top:14px;background:var(--o);color:#fff;border-radius:22px;padding:8px 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.fees{margin-top:14px;background:var(--o);color:#fff;border-radius:22px;padding:8px 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
 .fees div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0}
 .fees span{display:flex;flex-direction:column;line-height:1.25}.fees b{font-size:17px}.fees small{opacity:.85;font-size:14px}
+.exp{margin:14px 0 4px;padding:14px 16px;border-radius:16px;background:#fff4e6;border:1.5px solid var(--o);font-size:14.5px;line-height:1.45;color:#3a2a1a}.exp b{display:block;font-size:16px;margin-bottom:4px;color:var(--o)}
 .fees strong{font-size:24px;font-weight:800;white-space:nowrap}
 @media(max-width:700px){.steps,.fees{grid-template-columns:minmax(0,1fr)}.fees div+div{border-top:1px solid rgba(255,255,255,.3)}}
 </style>
@@ -162,7 +163,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;height:6
  <h2 class="rv">Acheter, c'est simple</h2>
  <div class="steps">
   <div class="rv"><b>1</b><h3>Choisis ton article</h3><p>Appuie sur le bouton vert Acheter.</p></div>
-  <div class="rv" style="--d:.08s"><b>2</b><h3>Touche ta zone</h3><p>Abidjan, Bassam-Bingerville ou intérieur du pays. Pas besoin d'écrire beaucoup.</p></div>
+  <div class="rv" style="--d:.08s"><b>2</b><h3>Touche ta zone</h3><p>Abidjan, Bingerville, Anyama, Port-Bouët, Bassam ou intérieur du pays. Pas besoin d'écrire beaucoup.</p></div>
   <div class="rv" style="--d:.16s"><b>3</b><h3>Envoie sur WhatsApp</h3><p>On t'appelle pour confirmer. Tu paies quand tu reçois.</p></div>
  </div>
  <div class="fees rv" id="fees"></div>
@@ -394,7 +395,7 @@ function renderProd(p){
    ${p.options.length?`<div class="opt"><p>${p.options.some(o=>!/^(noir|gris|rose|bleu|jaune|violet|vert|rouge|blanc)$/i.test(o))?'Modèle':'Couleur'}</p><div id="opts">${p.options.map((o,i)=>`<button class="${i?'':'on'}">${esc(o)}</button>`).join('')}</div></div>`:''}
    ${p.offres.length?`<div class="ofs" id="ofs">${p.offres.map((o,i)=>{const e=p.prix*o.qte-o.prix;return `<button class="${i?'':'on'}"><span>${esc(o.label)}${e>0?`<small>Tu économises ${fmt(e)}</small>`:''}</span><b>${fmt(o.prix)}</b></button>`}).join('')}</div>`:''}<div class="row">${p.offres.length?'':'<div class="qty"><button id="qm" aria-label="Moins">−</button><span id="qv">1</span><button id="qp" aria-label="Plus">+</button></div>'}<button class="btn bw" id="buy" style="font-size:18px">${I.bag}Acheter</button></div>
    <button class="btn bl" id="add" style="width:100%">${I.bag}Ajouter au panier</button>
-   <div class="blk" style="margin-top:18px;border:0;padding-top:4px"><div class="mini">${z.map(x=>`<div>${esc(x.zone)}<b>${fmt(x.prix)}</b></div>`).join('')}</div><p class="oktx" style="margin-top:10px">${I.chk.replace('<svg','<svg width="16" height="16"')} Paiement à la livraison, on t'appelle pour confirmer.</p></div>
+   <div class="blk" style="margin-top:18px;border:0;padding-top:4px"><div class="mini">${z.map(x=>`<div>${esc(x.zone)}<b>${fmt(x.prix)}</b></div>`).join('')}</div><p class="oktx" style="margin-top:10px">${I.chk.replace('<svg','<svg width="16" height="16"')} Paiement à la livraison, on t'appelle pour confirmer. Intérieur du pays : expédition par car, paiement avant envoi.</p></div>
    ${p.points.length?`<div class="blk rv"><h2>Ce qui fait la différence</h2><ul class="pts">${p.points.map(x=>`<li>${I.chk}<span>${esc(x)}</span></li>`).join('')}</ul></div>`:''}
    ${p.description?`<div class="blk rv"><h2>Description</h2><p>${esc(p.description)}</p></div>`:''}
    ${p.caracteristiques.length?`<div class="blk rv"><h2>Caractéristiques</h2><table class="spec">${p.caracteristiques.map(c=>`<tr><td>${esc(c.label)}</td><td>${esc(c.valeur)}</td></tr>`).join('')}</table></div>`:''}
@@ -458,7 +459,7 @@ function msg(){
  L.forEach(({c,p})=>{const o=p.offres[c.o];t+=`▪️ *${p.nom}*\n      ${o?o.label+(c.q>1?' × '+c.q:''):'Quantité : '+c.q}${c.opt?' · Choix : '+c.opt:''}\n      👉 *${fmt(lp(c,p))}*\n`});
  t+=`${S}\n🧾 Articles : ${fmt(s)}\n`;
  if(z)t+=`🚚 Livraison ${z.zone} : ${fmt(z.prix)}\n💰 *TOTAL À PAYER : ${fmt(s+z.prix)}*\n`;
- t+=`${S}\n📞 *Numéro :* ${tl}\n📍 *Zone :* ${z?z.zone:''}\n🏠 *Lieu :* ${lx||'_je vous envoie le lieu par vocal_ 🎤'}\n${S}\n✅ _Paiement à la livraison_\nMerci de me rappeler pour confirmer 🙏`;
+ t+=`${S}\n📞 *Numéro :* ${tl}\n📍 *Zone :* ${z?z.zone:''}\n🏠 *Lieu :* ${lx||'_je vous envoie le lieu par vocal_ 🎤'}\n${S}\n${z&&z.expedition?'🚌 _Expédition par car : envoyez-moi le numéro de paiement_':'✅ _Paiement à la livraison_'}\nMerci de me rappeler pour confirmer 🙏`;
  return t;
 }
 const ZI=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l6-3v16M11 21V3l8 4v14M8 10v.01M8 14v.01M15 10v.01M15 14v.01"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>'];
@@ -475,8 +476,9 @@ function go(n,back){
 function recap(){
  const z=D.livraison[zone],s=sub(ord.items),lx=$('#olx').value.trim();
  $('#orc').innerHTML=lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return `<div class="it"><img src="${src(p.medias[0]||'')}" alt=""><div><b>${esc(p.nom)}</b><br><small>${o?esc(o.label)+(c.q>1?' × '+c.q:''):'Quantité : '+c.q}${c.opt?' · '+esc(c.opt):''}</small></div><b>${fmt(lp(c,p))}</b></div>`}).join('')+
- `<div class="tot"><div><span>Livraison ${esc(z.zone)}</span><span>${fmt(z.prix)}</span></div><div class="tx"><span>Numéro</span><span>${esc($('#otl').value.trim())}</span></div><div class="tx"><span>Lieu</span><span>${esc(lx||'par vocal')}</span></div><div class="g"><span>Total à payer</span><span>${fmt(s+z.prix)}</span></div></div>`;
+ (z.expedition?`<div class="exp"><b>🚌 Expédition par car</b>À l'intérieur du pays, l'envoi se fait par car. Après ta commande, nous t'envoyons le numéro de paiement. Dès que le paiement est reçu, on expédie ton colis par car.</div>`:'')+`<div class="tot"><div><span>Livraison ${esc(z.zone)}</span><span>${fmt(z.prix)}</span></div><div class="tx"><span>Numéro</span><span>${esc($('#otl').value.trim())}</span></div><div class="tx"><span>Lieu</span><span>${esc(lx||'par vocal')}</span></div><div class="g"><span>Total à payer</span><span>${fmt(s+z.prix)}</span></div></div>`;
  $('#osend').href=waLink(msg());
+ if($('#onote'))$('#onote').textContent=z.expedition?'La commande part sur WhatsApp. On t\'envoie le numéro de paiement, puis on expédie.':'La commande part sur WhatsApp. Tu paies quand tu reçois.';
 }
 function openOrder(items,fromCart){
  ord={items,fromCart};zone=-1;try{window.fbq&&fbq('track','InitiateCheckout',pxc(items))}catch(e){}
@@ -504,7 +506,7 @@ function openOrder(items,fromCart){
    <h2 class="q">Vérifie ta commande</h2>
    <div id="orc"></div>
    <a class="btn bw send" id="osend" href="#" target="_blank" rel="noopener noreferrer">${I.chk.replace('<svg','<svg width="20" height="20"')}Valider la commande</a>
-   <p class="note">La commande part sur WhatsApp. Tu paies quand tu reçois.</p>
+   <p class="note" id="onote">La commande part sur WhatsApp. Tu paies quand tu reçois.</p>
   </div>
  </form>`;
  step=1;openSh($('#ord'));
