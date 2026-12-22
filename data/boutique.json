@@ -1379,7 +1379,7 @@
    "badge": "Lot de 3",
    "visible": true,
    "accroche": "3 lames dans un seul petit disque : tu épluches, tu râpes, tu enlèves les yeux des pommes de terre.",
-   "description": "Un éplucheur rond avec 3 lames différentes. Tu tournes le bouton du milieu pour choisir la lame : une lisse pour les peaux dures comme la pomme de terre et la carotte, une à petites dents pour les peaux fines comme la tomate, et une à grandes dents pour faire des filaments de concombre ou de carotte. Les lames qui ne servent pas restent rangées dans la coque transparente. La petite pointe sur le côté enlève les yeux des pommes de terre, et son trou permet de l'accrocher. Tu reçois 3 éplucheurs : un pour toi, les autres pour la famille ou à offrir.",
+   "description": "Un éplucheur rond avec 3 lames différentes. Tu tournes le bouton du milieu pour choisir la lame : une lisse pour les peaux dures comme la pomme de terre et la carotte, une à petites dents pour les peaux fines comme la tomate, et une à grandes dents pour faire des filaments de concombre ou de carotte. Les lames qui ne servent pas restent rangées dans la coque transparente. La petite pointe sur le côté enlève les yeux des pommes de terre, et son trou permet de l'accrocher. Tu reçois 3 éplucheurs : un pour toi, les autres pour la famille ou à offrir. Les couleurs sont envoyées selon le stock, sans choix possible.",
    "points": [
     "Lot de 3 éplucheurs, soit 1 500 F l'éplucheur",
     "3 lames : peau dure, peau fine, filaments",
@@ -1387,7 +1387,8 @@
     "Les lames se rangent dans la coque",
     "Pointe pour enlever les yeux des pommes de terre",
     "Tomate, concombre, carotte, pomme de terre",
-    "Petit, se range dans un tiroir ou s'accroche"
+    "Petit, se range dans un tiroir ou s'accroche",
+    "Couleurs selon le stock, sans choix possible"
    ],
    "caracteristiques": [
     {
@@ -1400,7 +1401,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Selon le stock"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "contenu": "3 éplucheurs multifonction",
@@ -1423,14 +1424,15 @@
    "badge": "6 = 1 an",
    "visible": true,
    "accroche": "6 brosses pour toute l'année : ton enfant en change tous les 2 mois.",
-   "description": "Une brosse à dents en forme de U, avec des poils souples en silicone et un petit manche en cœur facile à tenir. Elle rend le brossage plus amusant pour les enfants qui n'aiment pas la brosse classique. Une brosse à dents s'use : il faut la changer tous les 2 mois. Avec ce lot de 6 brosses, ton enfant est équipé pour toute l'année. Tu mets le dentifrice dans le U, l'enfant mord doucement et fait de petits mouvements de gauche à droite. Un adulte doit rester à côté et finir le brossage si besoin.",
+   "description": "Une brosse à dents en forme de U, avec des poils souples en silicone et un manche facile à tenir. Elle rend le brossage plus amusant pour les enfants qui n'aiment pas la brosse classique. Une brosse à dents s'use : il faut la changer tous les 2 mois. Avec ce lot de 6 brosses, ton enfant est équipé pour toute l'année. Tu mets le dentifrice dans le U, l'enfant mord doucement et fait de petits mouvements de gauche à droite. Un adulte doit rester à côté et finir le brossage si besoin. Les couleurs et le manche sont envoyés selon le stock, sans choix possible.",
    "points": [
     "Lot de 6 brosses, soit moins de 1 000 F la brosse",
     "À changer tous les 2 mois : 6 brosses = 1 an",
     "Poils souples en silicone",
-    "Petit manche en cœur, facile à tenir",
+    "Manche facile à tenir",
     "Pour les enfants de 3 à 12 ans",
-    "Se rince à l'eau après usage"
+    "Se rince à l'eau après usage",
+    "Couleurs et manche selon le stock, sans choix possible"
    ],
    "caracteristiques": [
     {
@@ -1443,15 +1445,15 @@
     },
     {
      "label": "Dimensions",
-     "valeur": "9 × 4 cm"
+     "valeur": "9 × 4 cm (manche court)"
     },
     {
      "label": "Poils",
      "valeur": "Silicone souple"
     },
     {
-     "label": "Couleurs",
-     "valeur": "Rose et bleu, selon le stock"
+     "label": "Couleurs et manche",
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "contenu": "6 brosses à dents enfant en U",
