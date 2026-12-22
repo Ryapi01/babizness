@@ -1318,6 +1318,57 @@
     "images/batteuse-tete.webp",
     "images/batteuse-dimensions.webp"
    ]
+  },
+  {
+   "id": "capybara",
+   "nom": "Sac à dos enfant Capybara 3D",
+   "categorie": "Enfants",
+   "prix": 6900,
+   "badge": "6 modèles",
+   "visible": true,
+   "accroche": "Le capybara que les enfants adorent, en relief sur un petit sac à dos tout mignon.",
+   "description": "Un sac à dos pour les petits, avec un capybara en relief 3D sur le devant. Sa façade est moulée, donc le sac garde sa forme. Il a deux bretelles et une poignée en haut pour le porter à la main ou l'accrocher. Taille pratique pour la maternelle, le goûter, les sorties et les petits voyages. Une belle idée cadeau pour Noël ou un anniversaire. 6 modèles au choix : croco bleu nuit, fleurs rose, bonnet beige, cheval fuchsia, lune violet ou scooter bleu.",
+   "points": [
+    "Capybara en relief 3D",
+    "Façade moulée : le sac garde sa forme",
+    "Taille enfant : 32 × 26 × 8 cm",
+    "Deux bretelles et une poignée",
+    "Fermeture éclair double curseur",
+    "6 modèles, pour filles et garçons",
+    "Idéal en cadeau"
+   ],
+   "caracteristiques": [
+    {
+     "label": "Dimensions",
+     "valeur": "32 × 26 × 8 cm"
+    },
+    {
+     "label": "Pour",
+     "valeur": "Maternelle et petits enfants"
+    },
+    {
+     "label": "Modèles",
+     "valeur": "Croco, Fleurs, Bonnet, Cheval, Lune, Scooter"
+    }
+   ],
+   "options": [
+    "Croco bleu nuit",
+    "Fleurs rose",
+    "Bonnet beige",
+    "Cheval fuchsia",
+    "Lune violet",
+    "Scooter bleu"
+   ],
+   "contenu": "1 sac à dos enfant",
+   "medias": [
+    "images/capybara-modeles.webp",
+    "images/capybara-duo.webp",
+    "images/capybara-croco.webp",
+    "images/capybara-bonnet.webp",
+    "images/capybara-cheval.webp",
+    "images/capybara-lune.webp",
+    "images/capybara-dimensions.webp"
+   ]
   }
  ]
 }
