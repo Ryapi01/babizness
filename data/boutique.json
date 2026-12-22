@@ -1369,6 +1369,100 @@
     "images/capybara-lune.webp",
     "images/capybara-dimensions.webp"
    ]
+  },
+  {
+   "id": "eplucheur",
+   "nom": "Éplucheur multifonction 3 en 1",
+   "categorie": "Maison",
+   "prix": 4500,
+   "lot": "Lot de 3 éplucheurs",
+   "badge": "Lot de 3",
+   "visible": true,
+   "accroche": "3 lames dans un seul petit disque : tu épluches, tu râpes, tu enlèves les yeux des pommes de terre.",
+   "description": "Un éplucheur rond avec 3 lames différentes. Tu tournes le bouton du milieu pour choisir la lame : une lisse pour les peaux dures comme la pomme de terre et la carotte, une à petites dents pour les peaux fines comme la tomate, et une à grandes dents pour faire des filaments de concombre ou de carotte. Les lames qui ne servent pas restent rangées dans la coque transparente. La petite pointe sur le côté enlève les yeux des pommes de terre, et son trou permet de l'accrocher. Tu reçois 3 éplucheurs : un pour toi, les autres pour la famille ou à offrir.",
+   "points": [
+    "Lot de 3 éplucheurs, soit 1 500 F l'éplucheur",
+    "3 lames : peau dure, peau fine, filaments",
+    "Tu tournes le bouton pour changer de lame",
+    "Les lames se rangent dans la coque",
+    "Pointe pour enlever les yeux des pommes de terre",
+    "Tomate, concombre, carotte, pomme de terre",
+    "Petit, se range dans un tiroir ou s'accroche"
+   ],
+   "caracteristiques": [
+    {
+     "label": "Quantité",
+     "valeur": "3 éplucheurs"
+    },
+    {
+     "label": "Lames",
+     "valeur": "3 par éplucheur"
+    },
+    {
+     "label": "Couleurs",
+     "valeur": "Selon le stock"
+    }
+   ],
+   "contenu": "3 éplucheurs multifonction",
+   "medias": [
+    "images/eplucheur-lot3.webp",
+    "images/eplucheur-usages.webp",
+    "images/eplucheur-tomate.webp",
+    "images/eplucheur-concombre.webp",
+    "images/eplucheur-pomme-terre.webp",
+    "images/eplucheur-lames.webp",
+    "images/eplucheur-couleurs.webp"
+   ]
+  },
+  {
+   "id": "brosse",
+   "nom": "Brosse à dents enfant en U",
+   "categorie": "Enfants",
+   "prix": 5500,
+   "lot": "Lot de 6 brosses",
+   "badge": "6 = 1 an",
+   "visible": true,
+   "accroche": "6 brosses pour toute l'année : ton enfant en change tous les 2 mois.",
+   "description": "Une brosse à dents en forme de U, avec des poils souples en silicone et un petit manche en cœur facile à tenir. Elle rend le brossage plus amusant pour les enfants qui n'aiment pas la brosse classique. Une brosse à dents s'use : il faut la changer tous les 2 mois. Avec ce lot de 6 brosses, ton enfant est équipé pour toute l'année. Tu mets le dentifrice dans le U, l'enfant mord doucement et fait de petits mouvements de gauche à droite. Un adulte doit rester à côté et finir le brossage si besoin.",
+   "points": [
+    "Lot de 6 brosses, soit moins de 1 000 F la brosse",
+    "À changer tous les 2 mois : 6 brosses = 1 an",
+    "Poils souples en silicone",
+    "Petit manche en cœur, facile à tenir",
+    "Pour les enfants de 3 à 12 ans",
+    "Se rince à l'eau après usage"
+   ],
+   "caracteristiques": [
+    {
+     "label": "Quantité",
+     "valeur": "6 brosses"
+    },
+    {
+     "label": "Âge",
+     "valeur": "3 à 12 ans"
+    },
+    {
+     "label": "Dimensions",
+     "valeur": "9 × 4 cm"
+    },
+    {
+     "label": "Poils",
+     "valeur": "Silicone souple"
+    },
+    {
+     "label": "Couleurs",
+     "valeur": "Rose et bleu, selon le stock"
+    }
+   ],
+   "contenu": "6 brosses à dents enfant en U",
+   "medias": [
+    "images/brosse-lot6.webp",
+    "images/brosse-couleurs.webp",
+    "images/brosse-poils.webp",
+    "images/brosse-boite.webp",
+    "images/brosse-rose.webp",
+    "images/brosse-dimensions.webp"
+   ]
   }
  ]
 }
