@@ -55,11 +55,12 @@
    "nom": "Moto tournante transformable",
    "categorie": "Enfants",
    "prix": 7500,
-   "badge": "Coup de cœur",
+   "badge": "2 pour 14 000 F",
    "visible": true,
    "accroche": "Elle roule, tourne sur elle-même, s'ouvre en engin du futur et s'illumine de partout.",
    "description": "Une moto jouet avec son pilote, qui se transforme : les roues s'écartent et la moto devient un engin futuriste. Elle tourne sur elle-même, ses roues et son avant s'allument en couleurs, avec de la musique. Sous la moto, une roue universelle lui permet de changer de direction toute seule quand elle touche un mur ou un meuble : l'enfant n'a rien à guider.",
    "points": [
+    "Prends-en 2 pour 14 000 F : deux enfants, deux motos",
     "Se transforme : les roues s'écartent en mode futuriste",
     "Tourne sur elle-même à 360°",
     "Lumières de couleur et musique : encore plus fun le soir",
@@ -81,6 +82,18 @@
     }
    ],
    "contenu": "1 moto avec son pilote",
+   "offres": [
+    {
+     "label": "1 moto",
+     "qte": 1,
+     "prix": 7500
+    },
+    {
+     "label": "2 motos",
+     "qte": 2,
+     "prix": 14000
+    }
+   ],
    "medias": [
     "images/moto-transformable.webp",
     "images/moto-obstacles.webp",
