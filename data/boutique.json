@@ -904,7 +904,8 @@
     "Pied dépliable : pose le téléphone sur la table",
     "Aimant double face : se colle au frigo et au métal",
     "Tourne à 360°",
-    "Boutons cliquables anti-stress"
+    "Boutons cliquables anti-stress",
+        "Couleur selon le stock, sans choix possible"
    ],
    "caracteristiques": [
     {
@@ -917,7 +918,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Selon disponibilité"
+     "valeur": "Selon le stock, sans choix"
     },
     {
      "label": "Compatibilité",
