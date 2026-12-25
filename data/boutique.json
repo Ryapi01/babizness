@@ -893,7 +893,7 @@
    "id": "support",
    "nom": "Support téléphone magnétique 3 en 1",
    "categorie": "Maison",
-   "prix": 5000,
+   "prix": 4900,
    "badge": "2 pour 7 500 F",
    "visible": true,
    "accroche": "Anneau pour tenir ton téléphone, pied pour le poser, aimant pour le coller au frigo. Tout en un.",
@@ -931,7 +931,7 @@
     {
      "label": "1 support",
      "qte": 1,
-     "prix": 5000
+     "prix": 4900
     },
     {
      "label": "2 supports",
