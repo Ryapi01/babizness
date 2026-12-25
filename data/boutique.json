@@ -917,17 +917,14 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Blanc nacré ou noir graphite"
+     "valeur": "Selon disponibilité"
     },
     {
      "label": "Compatibilité",
      "valeur": "iPhone MagSafe ; autres téléphones avec coque ou plaque magnétique"
     }
    ],
-   "options": [
-    "Noir graphite",
-    "Blanc nacré"
-   ],
+   "options": [],
    "contenu": "1 support téléphone magnétique",
    "offres": [
     {
