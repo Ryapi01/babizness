@@ -63,7 +63,7 @@ content:
             fields:
               - { name: label, label: Nom, type: string }
               - { name: valeur, label: Valeur, type: string }
-          - { name: options, label: "Couleurs au choix (laisser vide si aucune)", type: string, list: true }
+          - { name: options, label: "Modèles au choix, jamais de couleurs (laisser vide si aucun)", type: string, list: true }
           - { name: contenu, label: Dans le colis, type: string }
           - name: offres
             label: "Offres par lot (ex. 2 pour 9 000 F) — laisser vide si aucune"

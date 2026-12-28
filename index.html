@@ -392,7 +392,7 @@ function renderProd(p){
    <h1>${esc(p.nom)}</h1>
    <p class="ac">${esc(p.accroche)}</p>
    <div class="prx"><strong>${fmt(p.prix)}</strong>${typeof p.ancien_prix==='number'?`<s>${fmt(p.ancien_prix)}</s>`:''}${p.lot?`<em>${esc(p.lot)}</em>`:''}</div>
-   ${p.options.length?`<div class="opt"><p>${p.options.some(o=>!/^(noir|gris|rose|bleu|jaune|violet|vert|rouge|blanc)$/i.test(o))?'Modèle':'Couleur'}</p><div id="opts">${p.options.map((o,i)=>`<button class="${i?'':'on'}">${esc(o)}</button>`).join('')}</div></div>`:''}
+   ${p.options.length?`<div class="opt"><p>Modèle</p><div id="opts">${p.options.map((o,i)=>`<button class="${i?'':'on'}">${esc(o)}</button>`).join('')}</div></div>`:''}
    ${p.offres.length?`<div class="ofs" id="ofs">${p.offres.map((o,i)=>{const e=p.prix*o.qte-o.prix;return `<button class="${i?'':'on'}"><span>${esc(o.label)}${e>0?`<small>Tu économises ${fmt(e)}</small>`:''}</span><b>${fmt(o.prix)}</b></button>`}).join('')}</div>`:''}<div class="row">${p.offres.length?'':'<div class="qty"><button id="qm" aria-label="Moins">−</button><span id="qv">1</span><button id="qp" aria-label="Plus">+</button></div>'}<button class="btn bw" id="buy" style="font-size:18px">${I.bag}Acheter</button></div>
    <button class="btn bl" id="add" style="width:100%">${I.bag}Ajouter au panier</button>
    <div class="blk" style="margin-top:18px;border:0;padding-top:4px"><div class="mini">${z.map(x=>`<div>${esc(x.zone)}<b>${fmt(x.prix)}</b></div>`).join('')}</div><p class="oktx" style="margin-top:10px">${I.chk.replace('<svg','<svg width="16" height="16"')} Paiement à la livraison, on t'appelle pour confirmer. Intérieur du pays : expédition par car, paiement avant envoi.</p></div>
@@ -556,11 +556,14 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&openEl)closeSh()});
 $('#cartBtn').onclick=openCart;
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;[...$('#chips').children].forEach(x=>x.classList.toggle('on',x===b));renderGrid()});
 
+/* Règle boutique : jamais de choix de couleur. Toute option contenant une couleur est ignorée. */
+const COUL=/^(couleurs?|noire?s?|blanc(he)?s?|gris(es?)?|bleue?s?|rouges?|verte?s?|jaunes?|roses?|violet(te)?s?|mauves?|oranges?|marrons?|beiges?|fuchsias?|turquoises?|dore(e|s|es)?|argent(e|es|ee|ees)?|bordeaux|kaki|creme|multicolores?|black|white|red|blue|green|pink)$/;
+const estCouleur=o=>o.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/[^a-z]+/).some(m=>COUL.test(m));
 function clean(p){
  if(!p||typeof p.id!=='string'||!/^[a-z0-9-]+$/i.test(p.id)||p.visible===false||!(typeof p.prix==='number'&&p.prix>0))return null;
  const arr=a=>Array.isArray(a)?a:[];
  return{id:p.id,nom:String(p.nom||''),categorie:String(p.categorie||''),prix:typeof p.prix==='number'&&p.prix>0?p.prix:null,ancien_prix:typeof p.ancien_prix==='number'&&p.ancien_prix>0?p.ancien_prix:null,lot:String(p.lot||''),badge:String(p.badge||''),accroche:String(p.accroche||''),description:String(p.description||''),contenu:String(p.contenu||''),
-  points:arr(p.points).map(String).filter(Boolean),caracteristiques:arr(p.caracteristiques).filter(c=>c&&c.label),options:arr(p.options).map(String).filter(Boolean),offres:arr(p.offres).filter(o=>o&&typeof o.prix==='number'&&o.prix>0&&Number.isInteger(o.qte)&&o.qte>0).map(o=>({label:String(o.label||''),qte:o.qte,prix:o.prix})),medias:arr(p.medias).filter(okMedia)};
+  points:arr(p.points).map(String).filter(Boolean),caracteristiques:arr(p.caracteristiques).filter(c=>c&&c.label),options:arr(p.options).map(String).filter(o=>o&&!estCouleur(o)),offres:arr(p.offres).filter(o=>o&&typeof o.prix==='number'&&o.prix>0&&Number.isInteger(o.qte)&&o.qte>0).map(o=>({label:String(o.label||''),qte:o.qte,prix:o.prix})),medias:arr(p.medias).filter(okMedia)};
 }
 function track(){
  const z=D.livraison[zone],s=sub(ord.items),tot=s+(z?z.prix:0);

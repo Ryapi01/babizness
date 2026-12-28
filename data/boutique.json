@@ -132,7 +132,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Noir ou gris"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "options": [],
@@ -170,7 +170,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Noir ou gris"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "options": [],
@@ -360,17 +360,14 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Bleu et jaune, ou rose et blanc"
+     "valeur": "Selon le stock, sans choix"
     },
     {
      "label": "Boîte",
      "valeur": "16,5 × 9 × 16,5 cm"
     }
    ],
-   "options": [
-    "Bleu",
-    "Rose"
-   ],
+   "options": [],
    "contenu": "1 pistolet à bulles, 1 plateau, 1 bouteille de liquide à bulles 50 ml, dans sa boîte",
    "offres": [
     {
@@ -409,7 +406,7 @@
     "Flacon de liquide vissé sous le pistolet",
     "Lumières bleues sur le côté et à l'avant",
     "Liquide doux, sans taches à l'intérieur",
-    "Look de pistolet spatial, 2 couleurs au choix",
+    "Look de pistolet spatial",
     "Dès 3 ans"
    ],
    "caracteristiques": [
@@ -419,7 +416,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Violet et blanc, ou jaune et blanc"
+     "valeur": "Selon le stock, sans choix"
     },
     {
      "label": "Âge",
@@ -430,10 +427,7 @@
      "valeur": "17,2 × 7,4 × 15 cm"
     }
    ],
-   "options": [
-    "Violet",
-    "Jaune"
-   ],
+   "options": [],
    "contenu": "1 pistolet à bulles avec son flacon, dans sa boîte",
    "medias": [
     "images/bulles-cool-violet.webp",
@@ -511,7 +505,7 @@
     "Réservoir anti-fuite : se retourne à 360° sans couler",
     "Pas de taches sur les habits ni dans la maison",
     "Lumières bleues à l'avant et sur les côtés",
-    "Look spatial, deux couleurs au choix",
+    "Look spatial que les enfants adorent",
     "Dès 3 ans"
    ],
    "caracteristiques": [
@@ -525,17 +519,14 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Violet ou jaune"
+     "valeur": "Selon le stock, sans choix"
     },
     {
      "label": "Boîte",
      "valeur": "17,2 × 7,4 × 15 cm"
     }
    ],
-   "options": [
-    "Violet",
-    "Jaune"
-   ],
+   "options": [],
    "contenu": "1 pistolet à bulles avec son réservoir de liquide, dans sa boîte",
    "medias": [
     "images/cosmo-jaune.webp",
@@ -580,7 +571,7 @@
     },
     {
      "label": "Couleurs du cadre",
-     "valeur": "Selon le stock disponible"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "contenu": "1 ardoise LCD 8,5 pouces avec son stylet",
@@ -629,7 +620,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Selon le stock disponible"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "contenu": "1 corde à sauter",
@@ -672,7 +663,7 @@
     },
     {
      "label": "Couleurs",
-     "valeur": "Selon le stock disponible"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "contenu": "1 gourde pliable avec son bouchon et son mousqueton",
@@ -741,7 +732,7 @@
    "prix": 2900,
    "visible": true,
    "accroche": "La gourde à cornes de renne que les enfants adorent porter à l'école.",
-   "description": "Une gourde transparente pour enfant avec un bouchon en forme de tête de renne et une étoile. Un appui sur l'étoile et le bouchon s'ouvre, la paille sort. Elle a une bandoulière colorée pour la porter en travers, à l'école ou en promenade. Le corps transparent montre ce qu'il reste à boire, et chaque gourde a son petit dessin : lapin, ourson, dino, astronaute… Plusieurs couleurs disponibles.",
+   "description": "Une gourde transparente pour enfant avec un bouchon en forme de tête de renne et une étoile. Un appui sur l'étoile et le bouchon s'ouvre, la paille sort. Elle a une bandoulière colorée pour la porter en travers, à l'école ou en promenade. Le corps transparent montre ce qu'il reste à boire, et chaque gourde a son petit dessin : lapin, ourson, dino, astronaute… La couleur et le dessin sont envoyés selon le stock, sans choix possible.",
    "points": [
     "Bouchon renne qui s'ouvre d'un appui sur l'étoile",
     "Paille intégrée, facile pour les petits",
@@ -761,7 +752,7 @@
     },
     {
      "label": "Couleurs et dessins",
-     "valeur": "Selon le stock disponible"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
    "contenu": "1 gourde avec paille et bandoulière",
@@ -808,15 +799,10 @@
     },
     {
      "label": "Couleurs de l'écrin",
-     "valeur": "Rouge, vert, noir ou blanc"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
-   "options": [
-    "Rouge",
-    "Vert",
-    "Noir",
-    "Blanc"
-   ],
+   "options": [],
    "contenu": "1 écrin cœur, 1 bague offerte, 1 boîte cadeau",
    "offres": [
     {
@@ -905,7 +891,7 @@
     "Aimant double face : se colle au frigo et au métal",
     "Tourne à 360°",
     "Boutons cliquables anti-stress",
-        "Couleur selon le stock, sans choix possible"
+    "Couleur selon le stock, sans choix possible"
    ],
    "caracteristiques": [
     {
@@ -1321,7 +1307,7 @@
    "badge": "6 modèles",
    "visible": true,
    "accroche": "Le capybara que les enfants adorent, en relief sur un petit sac à dos tout mignon.",
-   "description": "Un sac à dos pour les petits, avec un capybara en relief 3D sur le devant. Sa façade est moulée, donc le sac garde sa forme. Il a deux bretelles et une poignée en haut pour le porter à la main ou l'accrocher. Taille pratique pour la maternelle, le goûter, les sorties et les petits voyages. Une belle idée cadeau pour Noël ou un anniversaire. 6 modèles au choix : croco bleu nuit, fleurs rose, bonnet beige, cheval fuchsia, lune violet ou scooter bleu.",
+   "description": "Un sac à dos pour les petits, avec un capybara en relief 3D sur le devant. Sa façade est moulée, donc le sac garde sa forme. Il a deux bretelles et une poignée en haut pour le porter à la main ou l'accrocher. Taille pratique pour la maternelle, le goûter, les sorties et les petits voyages. Une belle idée cadeau pour Noël ou un anniversaire. 6 modèles au choix : croco, fleurs, bonnet, cheval, lune ou scooter.",
    "points": [
     "Capybara en relief 3D",
     "Façade moulée : le sac garde sa forme",
@@ -1346,12 +1332,12 @@
     }
    ],
    "options": [
-    "Croco bleu nuit",
-    "Fleurs rose",
-    "Bonnet beige",
-    "Cheval fuchsia",
-    "Lune violet",
-    "Scooter bleu"
+    "Croco",
+    "Fleurs",
+    "Bonnet",
+    "Cheval",
+    "Lune",
+    "Scooter"
    ],
    "contenu": "1 sac à dos enfant",
    "medias": [
