@@ -21,7 +21,7 @@
  "facebook": "https://www.facebook.com/share/1A1ecYw7Rc/",
  "pixel_facebook": "1870440437127359",
  "suivi_url": "https://script.google.com/macros/s/AKfycbzkVUAcDVjSvixi-0siuOkQX0NMxt2tSZVbDuFRAsjca2fzz8lDVK7_ms57Crh9bQpo/exec",
- "annonce": "Paiement à la livraison à Abidjan · Abidjan 1 000 F · Bingerville, Anyama, Port-Bouët 1 500 F · Bassam et intérieur 2 000 F · Commande en 1 minute",
+ "annonce": "Paiement à la livraison à Abidjan · Abidjan 1 000 F · Bingerville, Anyama, Port-Bouët, Songon 1 500 F · Bassam et intérieur 2 000 F · Commande en 1 minute",
  "livraison": [
   {
    "zone": "À Abidjan",
@@ -30,7 +30,7 @@
    "aide": "Ex : Yopougon Selmer, près de la pharmacie"
   },
   {
-   "zone": "Bingerville, Anyama, Port-Bouët",
+   "zone": "Bingerville, Anyama, Port-Bouët, Songon",
    "detail": "Livraison à domicile",
    "prix": 1500,
    "aide": "Ex : Bingerville, cité Feh Kessé"
@@ -1098,14 +1098,10 @@
     },
     {
      "label": "Couleurs du socle",
-     "valeur": "Rouge, noir ou bleu"
+     "valeur": "Selon le stock, sans choix"
     }
    ],
-   "options": [
-    "Rouge",
-    "Noir",
-    "Bleu"
-   ],
+   "options": [],
    "contenu": "1 hélicoptère parfum solaire avec sa recharge de parfum",
    "medias": [
     "images/helico-rouge-auto.webp",
