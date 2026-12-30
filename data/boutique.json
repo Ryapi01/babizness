@@ -109,7 +109,7 @@
    "categorie": "Sport",
    "prix": 7900,
    "badge": "Nouveau",
-   "visible": true,
+   "visible": false,
    "accroche": "Fais tes abdos à la maison et suis ta vidéo d'entraînement sur le support téléphone.",
    "description": "Une barre d'abdos qui se fixe au sol par deux ventouses, avec des rouleaux en mousse pour bloquer les pieds et un élastique de traction avec poignée. En haut, un support tient ton téléphone face à toi : tu suis ta séance ou ta musique pendant l'effort. Elle se pose sur un carrelage ou un sol lisse, sans perceuse ni vis.",
    "points": [
