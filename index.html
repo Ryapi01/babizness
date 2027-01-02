@@ -278,6 +278,7 @@ footer p{opacity:.7;margin:8px 0 0;max-width:38ch}
 .stp{font-size:17px;font-weight:700;margin:16px 0 10px;display:flex;gap:8px;align-items:center}.stp i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--o);color:#fff;font-size:14px}
 .nxt{display:none}.nxt.on{display:block;animation:vin .45s var(--ez)}
 .f small.h{display:block;color:var(--mut);font-size:14px;margin-top:6px}
+.cm{grid-template-columns:repeat(2,minmax(0,1fr))}.cm button{min-height:60px;padding:8px 14px;font-size:17px}.cm small{line-height:1.25}[hidden]{display:none!important}
 .zs button:active{transform:scale(.98)}
 .zs button.on{border-color:var(--o);background:var(--o2)}
 .zs small{display:block;color:var(--mut);font-size:13px;font-weight:500}.zs b{white-space:nowrap}
@@ -452,14 +453,23 @@ $('#cart').addEventListener('click',e=>{const t=e.target.closest('button');if(!t
  if(r!=null)cart.splice(+r,1);if(m!=null){cart[m].q--;if(cart[m].q<1)cart.splice(+m,1)}if(p!=null)cart[p].q=Math.min(20,cart[p].q+1);
  save();count();renderCart()});
 
+let com='';
+const nrm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const cn=c=>String(c).split(' (')[0].trim();
+const coms=z=>z&&Array.isArray(z.communes)?z.communes.filter(Boolean):[];
+const seq=()=>{const z=D.livraison[zone];return zone<0?[1,1.5,2,3,4]:[1,...(z.expedition||coms(z).length?[1.5]:[]),2,...(z.expedition?[]:[3]),4]};
+const pas=d=>{const q=seq();return q[Math.max(0,Math.min(q.length-1,q.indexOf(step)+d))]};
+const base=()=>{const z=D.livraison[zone];return!z?'':z.expedition?($('#ovl')?$('#ovl').value.trim():''):com||(coms(z).length||z.zone.includes(',')?'':z.zone.replace(/^À /,''))};
+/* lieu envoyé : « Commune, précision », jamais vide */
+const lieu=()=>{const b=base();let x=$('#olx')?$('#olx').value.trim():'';if(D.livraison[zone]&&D.livraison[zone].expedition)x='';if(b&&nrm(x).startsWith(nrm(b))){let i=0,n=0;const k=nrm(b).length;while(i<x.length&&n<k){n+=nrm(x[i]).length;i++}x=x.slice(i).replace(/^[\s,.:;-]+/,'')}return[b,x].filter(Boolean).join(', ')};
 function msg(){
- const L=lines(ord.items),z=D.livraison[zone],lx=$('#olx')?$('#olx').value.trim():'',tl=$('#otl')?$('#otl').value.trim():'',S='━━━━━━━━━━━━━━';
+ const L=lines(ord.items),z=D.livraison[zone],lx=lieu(),voc=z&&!z.expedition&&$('#olx')&&!$('#olx').value.trim(),tl=$('#otl')?$('#otl').value.trim():'',S='━━━━━━━━━━━━━━';
  const s=sub(ord.items);
  let t=`🛍️ *NOUVELLE COMMANDE – BABIZNESS*\n${S}\n📦 *ARTICLES*\n`;
  L.forEach(({c,p})=>{const o=p.offres[c.o];t+=`▪️ *${p.nom}*\n      ${o?o.label+(c.q>1?' × '+c.q:''):'Quantité : '+c.q}${c.opt?' · Choix : '+c.opt:''}\n      👉 *${fmt(lp(c,p))}*\n`});
  t+=`${S}\n🧾 Articles : ${fmt(s)}\n`;
  if(z)t+=`🚚 Livraison ${z.zone} : ${fmt(z.prix)}\n💰 *TOTAL À PAYER : ${fmt(s+z.prix)}*\n`;
- t+=`${S}\n📞 *Numéro :* ${tl}\n📍 *Zone :* ${z?z.zone:''}\n🏠 *Lieu :* ${lx||'_je vous envoie le lieu par vocal_ 🎤'}\n${S}\n${z&&z.expedition?'🚌 _Expédition par car_':'✅ _Paiement à la livraison_'}\nMerci de me rappeler pour confirmer 🙏${z&&z.expedition?'\n\nVous aviez dit que pour l\'intérieur du pays, je paie d\'abord avant expédition. Puis-je avoir le numéro du dépôt ?':''}`;
+ t+=`${S}\n📞 *Numéro :* ${tl}\n📍 *Zone :* ${z?z.zone:''}\n🏠 *Lieu :* ${lx}${voc?' _(je précise par vocal)_ 🎤':''}\n${S}\n${z&&z.expedition?'🚌 _Expédition par car_':'✅ _Paiement à la livraison_'}\nMerci de me rappeler pour confirmer 🙏${z&&z.expedition?'\n\nVous aviez dit que pour l\'intérieur du pays, je paie d\'abord avant expédition. Puis-je avoir le numéro du dépôt ?':''}`;
  return t;
 }
 const ZI=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l6-3v16M11 21V3l8 4v14M8 10v.01M8 14v.01M15 10v.01M15 14v.01"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>'];
@@ -467,22 +477,36 @@ let step=1;
 function go(n,back){
  step=n;
  document.querySelectorAll('#ord .st').forEach(s=>{const on=+s.dataset.s===n;s.classList.toggle('on',on);s.classList.toggle('bk',on&&!!back)});
- $('#prg').style.width=(n*25)+'%';$('#stn').textContent='Étape '+n+' sur 4';
+ const q=seq(),k=q.indexOf(n)+1;$('#prg').style.width=(k/q.length*100)+'%';$('#stn').textContent='Étape '+k+' sur '+q.length;
+ if(n===1.5)sous();
  $('#obk').style.visibility=n>1?'visible':'hidden';
- $('#ord').classList.toggle('top',n===2||n===3);$('#ord').scrollTop=0;
+ $('#ord').classList.toggle('top',n===2||n===3||(n===1.5&&!!D.livraison[zone].expedition));$('#ord').scrollTop=0;
+ if(n===3)$('#olh').textContent='Livraison à '+base()+'. Écris ton quartier ou un repère. Tu peux aussi l\'envoyer en vocal.';
  if(n===4)recap();
- const f={2:'#otl',3:'#olx'}[n];if(f){$(f).focus({preventScroll:true});setTimeout(()=>{if(document.activeElement!==$(f))$(f).focus({preventScroll:true})},350)}else if(document.activeElement)document.activeElement.blur();
+ const f={1.5:D.livraison[zone]&&D.livraison[zone].expedition?'#ovl':'',2:'#otl',3:'#olx'}[n];if(f){$(f).focus({preventScroll:true});setTimeout(()=>{if(document.activeElement!==$(f))$(f).focus({preventScroll:true})},350)}else if(document.activeElement)document.activeElement.blur();
 }
+function sous(){
+ const z=D.livraison[zone],C=coms(z),v=!!z.expedition;
+ $('#sbq').textContent=v?'Dans quelle ville ?':/abidjan/i.test(z.zone)?'Quelle commune ?':'Où exactement ?';
+ $('#sbp').textContent=v?'Écris ta ville. Tu peux ajouter la gare.':'Touche ta commune pour continuer.';
+ $('#sbl').hidden=v;$('#sbv').hidden=!v;
+ if(v)$('#ovl').placeholder=z.aide||'Ta ville';
+ else $('#sbl').innerHTML=C.map(c=>{const h=(String(c).match(/\((.*)\)/)||[])[1];return`<button type="button" role="radio" aria-checked="${com===cn(c)}" class="${com===cn(c)?'on':''}" data-c="${esc(cn(c))}"><span>${esc(cn(c))}${h?`<small>${esc(h)}</small>`:''}</span></button>`}).join('');
+}
+function okVille(){
+ const t=$('#ovl'),x=nrm(t.value),o=D.livraison.flatMap(z=>z.expedition?[]:coms(z).map(c=>[cn(c),z.zone])).concat([['Abidjan','À Abidjan'],['Bassam','Grand-Bassam'],['Grand-Bassam','Grand-Bassam']]).find(c=>x.startsWith(nrm(c[0])));
+ const m=x.replace(/[0-9]/g,'').length<2?'Écris le nom de ta ville.':o?o[0]+' n\'est pas à l\'intérieur du pays. Reviens en arrière et choisis « '+o[1]+' ».':'';
+ t.classList.toggle('bad',!!m);$('#evl').textContent=m;if(m)t.focus();return!m}
 function recap(){
- const z=D.livraison[zone],s=sub(ord.items),lx=$('#olx').value.trim();
+ const z=D.livraison[zone],s=sub(ord.items),lx=lieu();
  $('#orc').innerHTML=lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return `<div class="it"><img src="${src(p.medias[0]||'')}" alt=""><div><b>${esc(p.nom)}</b><br><small>${o?esc(o.label)+(c.q>1?' × '+c.q:''):'Quantité : '+c.q}${c.opt?' · '+esc(c.opt):''}</small></div><b>${fmt(lp(c,p))}</b></div>`}).join('')+
- (z.expedition?`<div class="exp"><b>🚌 Expédition par car</b>À l'intérieur du pays, l'envoi se fait par car. Après ta commande, nous t'envoyons le numéro de paiement. Dès que le paiement est reçu, on expédie ton colis par car.</div>`:'')+`<div class="tot"><div><span>Livraison ${esc(z.zone)}</span><span>${fmt(z.prix)}</span></div><div class="tx"><span>Numéro</span><span>${esc($('#otl').value.trim())}</span></div><div class="tx"><span>Lieu</span><span>${esc(lx||'par vocal')}</span></div><div class="g"><span>Total à payer</span><span>${fmt(s+z.prix)}</span></div></div>`;
+ (z.expedition?`<div class="exp"><b>🚌 Expédition par car</b>À l'intérieur du pays, l'envoi se fait par car. Après ta commande, nous t'envoyons le numéro de paiement. Dès que le paiement est reçu, on expédie ton colis par car.</div>`:'')+`<div class="tot"><div><span>Livraison ${esc(z.zone)}</span><span>${fmt(z.prix)}</span></div><div class="tx"><span>Numéro</span><span>${esc($('#otl').value.trim())}</span></div><div class="tx"><span>Lieu</span><span>${esc(lx)}</span></div><div class="g"><span>Total à payer</span><span>${fmt(s+z.prix)}</span></div></div>`;
  $('#osend').href=waLink(msg());
  if($('#onote'))$('#onote').textContent=z.expedition?'La commande part sur WhatsApp. On t\'appelle, puis tu paies la totalité avant l\'envoi du colis au car.':'La commande part sur WhatsApp. Tu paies quand tu reçois.';
  if($('#owarn')){const n=String(D.numero_affiche||'');$('#owarn').hidden=!z.expedition;$('#owarn').textContent='⚠️ Attention aux arnaques : seul le '+n+' peut t\'appeler pour ta commande. Si un autre numéro t\'appelle ou te demande de l\'argent, ne paie pas et préviens-nous sur WhatsApp au '+n+'.'}
 }
 function openOrder(items,fromCart){
- ord={items,fromCart};zone=-1;try{window.fbq&&fbq('track','InitiateCheckout',pxc(items))}catch(e){}
+ ord={items,fromCart};zone=-1;com='';try{window.fbq&&fbq('track','InitiateCheckout',pxc(items))}catch(e){}
  const Z=D.livraison||[],s=sub(items);
  $('#ord').innerHTML=`<div class="grip"></div>
  <div class="shh"><button type="button" class="x" id="obk" aria-label="Retour" style="visibility:hidden">‹</button><span class="stn" id="stn">Étape 1 sur 4</span><button class="x" data-x aria-label="Fermer">×</button></div>
@@ -492,14 +516,19 @@ function openOrder(items,fromCart){
    <h2 class="q">Où es-tu ?</h2><p class="qs">Articles : ${fmt(s)}. Touche ta zone pour voir la livraison.</p>
    <div class="zs" role="radiogroup" aria-label="Zone de livraison">${Z.map((z,i)=>`<button type="button" role="radio" aria-checked="false" data-z="${i}">${ZI[i?1:0]}<span>${esc(z.zone)}<small>${esc(z.detail)}</small></span><b>${fmt(z.prix)}</b></button>`).join('')}</div>
   </div>
+  <div class="st" data-s="1.5">
+   <h2 class="q" id="sbq"></h2><p class="qs" id="sbp"></p>
+   <div class="zs cm" id="sbl" role="radiogroup" aria-label="Commune"></div>
+   <div id="sbv" hidden><input id="ovl" maxlength="60" autocomplete="address-level2" aria-label="Ta ville" class="big"><div class="er" id="evl"></div><button type="button" class="btn bo send" data-n="2">Suivant</button></div>
+  </div>
   <div class="st" data-s="2">
    <h2 class="q">Ton numéro de téléphone</h2><p class="qs">On t'appelle pour confirmer la livraison ou t'aider à finir ta commande.</p>
    <input id="otl" type="tel" inputmode="numeric" autocomplete="tel" placeholder="07 00 00 00 00" maxlength="20" aria-label="Ton numéro de téléphone" class="big"><div class="er" id="etl"></div>
    <button type="button" class="btn bo send" data-n="3">Suivant</button>
   </div>
   <div class="st" data-s="3">
-   <h2 class="q">Ton quartier ou ta ville</h2><p class="qs" id="olh"></p>
-   <input id="olx" placeholder="Quartier ou ville" maxlength="140" autocomplete="street-address" aria-label="Ton quartier ou ta ville" class="big">
+   <h2 class="q">Ton quartier</h2><p class="qs" id="olh"></p>
+   <input id="olx" placeholder="Ton quartier" maxlength="140" autocomplete="street-address" aria-label="Ton quartier" class="big">
    <button type="button" class="btn bo send" data-n="4">Suivant</button>
    <button type="button" class="skip" data-n="4">Je préfère envoyer un vocal</button>
   </div>
@@ -532,16 +561,17 @@ function gsend(o){
 }
 function arts(){return lines(ord.items).map(({c,p})=>{const o=p.offres[c.o];return (o?o.label:c.q+' x')+' '+p.nom+(c.opt?' ('+c.opt+')':'')}).join(' + ')}
 let vu='';
-function prospect(){const z=D.livraison[zone],a=arts(),n=$('#otl').value.trim();if(vu===n+a)return;vu=n+a;gsend({type:'prospect',articles:a,total:String(sub(ord.items)+(z?z.prix:0)),zone:z?z.zone:'',numero:n})}
-function next(n){if(n===3){if(!okTel())return;prospect()}go(n)}
+function prospect(){const z=D.livraison[zone],a=arts(),n=$('#otl').value.trim();if(vu===n+a)return;vu=n+a;gsend({type:'prospect',articles:a,total:String(sub(ord.items)+(z?z.prix:0)),zone:z?z.zone:'',lieu:lieu(),numero:n})}
+function next(n){const ex=D.livraison[zone]&&D.livraison[zone].expedition;if(step===1.5&&ex&&!okVille())return;if(step===2&&n>2){if(!okTel())return;prospect()}go(n===3&&ex?4:n)}
 $('#ord').addEventListener('input',e=>{if(e.target.id==='otl'&&e.target.value.replace(/\D/g,'').length>=8){e.target.classList.remove('bad');$('#etl').textContent=''}});
 $('#ord').addEventListener('submit',e=>e.preventDefault());
-$('#ord').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();next(step+1)}});
+$('#ord').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();next(pas(1))}});
 $('#ord').addEventListener('click',e=>{
  const t=e.target.closest('button,a');if(!t)return;
  if(t.hasAttribute('data-x')){closeSh();return}
- if(t.id==='obk'){if(step>1)go(step-1,true);return}
- if(t.dataset.z!=null){zone=+t.dataset.z;t.parentElement.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b===t);b.setAttribute('aria-checked',b===t)});const z=D.livraison[zone];$('#olx').placeholder=z.aide||'Quartier ou ville';$('#olh').textContent='Livraison '+z.zone+'. Tu peux aussi laisser vide et envoyer un vocal.';setTimeout(()=>go(2),260);return}
+ if(t.id==='obk'){if(step>1)go(pas(-1),true);return}
+ if(t.dataset.z!=null){const n=+t.dataset.z;if(n!==zone){zone=n;com='';$('#olx').value=''}t.parentElement.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b===t);b.setAttribute('aria-checked',b===t)});const z=D.livraison[zone];$('#olx').placeholder=z.aide||'Ton quartier';setTimeout(()=>{if(step===1)go(pas(1))},260);return}
+ if(t.dataset.c!=null){com=t.dataset.c;t.parentElement.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b===t);b.setAttribute('aria-checked',b===t)});setTimeout(()=>{if(step===1.5)go(2)},260);return}
  if(t.dataset.n){if(t.classList.contains('skip'))$('#olx').value='';next(+t.dataset.n);return}
  if(t.id==='osend'){
   if(zone<0){e.preventDefault();return}
@@ -569,7 +599,7 @@ function track(){
  const z=D.livraison[zone],s=sub(ord.items),tot=s+(z?z.prix:0);
  const a=arts();
  try{if(window.fbq)fbq('track','Purchase',Object.assign(pxc(ord.items),{value:tot,content_name:a}))}catch(e){}
- gsend({type:'valide',articles:a,total:String(tot),zone:z?z.zone:'',lieu:$('#olx').value.trim(),numero:$('#otl').value.trim()});
+ gsend({type:'valide',articles:a,total:String(tot),zone:z?z.zone:'',lieu:lieu(),numero:$('#otl').value.trim()});
 }
 function pixel(id){
  if(!/^\d{6,20}$/.test(String(id||'')))return;
@@ -600,7 +630,7 @@ const sndUI=()=>{$('#sndW').style.display=muted?'none':'';$('#sndX').style.displ
 $('#sndBtn').addEventListener('click',e=>{e.stopPropagation();muted=!muted;try{localStorage.setItem('bz-son',muted?'0':'1')}catch(e){}sndUI();if(!muted)play('tap')});
 document.addEventListener('click',e=>{const t=e.target.closest('a,button');if(!t||t.id==='sndBtn')return;
  if(t.id==='osend'){if(zone>-1){win();confetti()}return}
- if(t.matches('a.pc,a.sl,a.back,#buy,#sbb,#add,#cartBtn,#cgo,#hwa,[data-z],[data-n]'))play(t.id==='add'?'add':'tap')});
+ if(t.matches('a.pc,a.sl,a.back,#buy,#sbb,#add,#cartBtn,#cgo,#hwa,[data-z],[data-c],[data-n]'))play(t.id==='add'?'add':'tap')});
 const win=()=>{if(muted)return;[[523,0],[659,110],[784,220],[1047,330]].forEach(([f,d])=>setTimeout(()=>tone(f,.18,'triangle',.13),d));setTimeout(()=>{tone(1047,.6,'triangle',.12);tone(1319,.6,'sine',.07);tone(1568,.6,'sine',.05)},470);try{navigator.vibrate&&navigator.vibrate([30,50,30,50,80])}catch(e){}};
 function confetti(){
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;

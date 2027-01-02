@@ -27,19 +27,36 @@
    "zone": "À Abidjan",
    "detail": "Toutes les communes, sauf Port-Bouët",
    "prix": 1000,
-   "aide": "Ex : Yopougon Selmer, près de la pharmacie"
+   "aide": "Ex : Selmer, près de la pharmacie",
+   "communes": [
+    "Yopougon",
+    "Abobo",
+    "Cocody (Angré, Riviera, 2 Plateaux…)",
+    "Adjamé",
+    "Marcory",
+    "Koumassi",
+    "Treichville",
+    "Plateau",
+    "Attécoubé"
+   ]
   },
   {
    "zone": "Bingerville, Anyama, Port-Bouët, Songon",
    "detail": "Livraison à domicile",
    "prix": 1500,
-   "aide": "Ex : Bingerville, cité Feh Kessé"
+   "aide": "Ex : cité Feh Kessé",
+   "communes": [
+    "Bingerville",
+    "Anyama",
+    "Port-Bouët",
+    "Songon"
+   ]
   },
   {
    "zone": "Grand-Bassam",
    "detail": "Livraison à domicile",
    "prix": 2000,
-   "aide": "Ex : Bassam, quartier France"
+   "aide": "Ex : quartier France"
   },
   {
    "zone": "Intérieur du pays",

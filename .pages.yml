@@ -38,6 +38,8 @@ content:
           - { name: detail, label: Détail, type: string }
           - { name: prix, label: Prix (F), type: number }
           - { name: aide, label: Exemple affiché dans la case lieu exact, type: string }
+          - { name: expedition, label: "Intérieur du pays : le client écrit sa ville, paiement avant envoi", type: boolean }
+          - { name: communes, label: "Communes à choisir (une par ligne ; entre parenthèses : les quartiers connus)", type: string, list: true }
       - name: produits
         label: Produits
         type: object
